@@ -1,0 +1,237 @@
+/* SPL Vendas — generated from tokens.json */
+:root, [data-theme="claro"] {
+  --marinho-950: #01143a; /* Marinho profundo. Faixas de rodapé, áreas de respiro escuras e a superfície do tema escuro; sombra e eco do pattern marinho e do tom sobre tom. */
+  --marinho-900: #072455; /* Marinho SPL, a cor das letras SPL no logotipo. Cor dominante da marca: paredes, capas, títulos e texto sobre branco (15,1:1); fundo do pattern marinho e do tom sobre tom, contraste do pattern branco. */
+  --marinho-800: #153469; /* Sombra das ilustrações sobre marinho; contraste do pattern tom sobre tom; divisórias sutis sobre marinho-900. */
+  --marinho-700: #254781; /* Luz das ilustrações tom sobre tom e azul do pattern tom sobre tom; sombra das ilustrações negativo; tom principal do pattern institucional marinho; linhas finas no tema escuro. */
+  --marinho-500: #5675a8; /* Bordas de controles no tema escuro (3,2:1 sobre marinho-900); séries secundárias em gráficos; acento do pattern tom sobre tom; tom médio do pattern institucional marinho. */
+  --marinho-300: #9aadce; /* Texto secundário no tema escuro (6,6:1 sobre marinho-900; 8:1 sobre marinho-950). */
+  --marinho-100: #e0e7f2; /* Fundo de destaque suave em documentos claros, células de tabela; contraste do pattern claro. */
+  --marinho-50: #f1f5fa; /* Fundo alternado de seções e linhas de tabela no tema claro. */
+  --coral-700: #b74539; /* Coral para texto pequeno sobre branco (5,4:1): números de destaque, links. */
+  --coral-600: #d35749; /* Anel de foco no tema claro (4:1 sobre branco). */
+  --coral-500: #ec6d5d; /* Coral Vendas, a cor de VENDAS no logotipo. O acento: o resultado, a venda acontecendo. Até 10% da área de qualquer peça; no pattern SPL, cerca de 1 peça em cada 30; no pattern institucional, 5 em 72, uma por fileira. Texto sobre ele em marinho-900 (5:1), nunca em branco abaixo de 24px. */
+  --coral-300: #f3ada1; /* Coral claro para gráficos e ilustrações sobre marinho. */
+  --coral-100: #fce5e1; /* Fundo de realce suave em documentos claros; acento do pattern claro. */
+  --aco-900: #282b2a; /* Grafite. Texto neutro quando o marinho pesar demais (tabelas longas). */
+  --aco-700: #5b5e5d; /* Texto secundário sobre branco (6,5:1) e sobre aco-50 (6,1:1). */
+  --aco-600: #797c7b; /* Bordas de controles no tema claro (4,2:1 sobre branco). */
+  --aco-400: #acafae; /* Aço SPL, a cor do símbolo no logotipo. Símbolo e peças decorativas. Decorativo: sobre branco tem 2,2:1, nunca use para texto ou ícone informativo. */
+  --aco-200: #d7dad9; /* Sombra a 45° das ilustrações e dos grafismos; contraste do pattern SPL marinho e do pattern institucional; linhas finas. */
+  --aco-100: #ebeded; /* Fundos neutros; sombra e eco do pattern branco. */
+  --aco-50: #f5f7f7; /* Superfície clara alternativa (cartões, painéis); sombra e eco do pattern claro. */
+  --azul-700: #0e72a4; /* Azul para texto pequeno e ícones sobre branco (5,3:1), quando o azul precisar informar. Nunca no lugar de texto-destaque. */
+  --azul-500: #149cd8; /* Azul de apoio, da referência de linguagem: luz das ilustrações, peças azuis do pattern, gráficos e destaques sobre marinho (4,9:1, serve para texto). Sobre branco tem 3,1:1: só grafismo ou texto de 24px ou mais. Tem a mesma luminância do coral: nunca use os dois para diferenciar informação. */
+  --azul-300: #8acdec; /* Azul claro para gráficos e ilustrações sobre marinho (8,6:1); azul claro do pattern institucional. */
+  --azul-100: #dcf0f9; /* Azul do pattern claro; fundo de realce frio em documentos claros. */
+  --branco: #ffffff; /* Papel e fundo do tema claro; texto e logotipo sobre marinho; fundo do pattern branco e do claro. */
+  --fundo: var(--branco); /* Fundo da página ou da peça. */
+  --superficie: var(--aco-50); /* Painéis e blocos sobre o fundo. */
+  --texto: var(--marinho-900); /* Texto principal sobre fundo e superficie (14:1 ou mais nos dois temas). */
+  --texto-suave: var(--aco-700); /* Legendas, metadados e apoio sobre fundo e superficie (6:1 ou mais). */
+  --texto-destaque: var(--coral-700); /* Números e palavras em destaque sobre fundo e superficie (5:1 ou mais). */
+  --linha: var(--aco-200); /* Divisórias decorativas e fios de tabela. */
+  --linha-forte: var(--aco-600); /* Bordas de campos e controles (3:1 ou mais sobre fundo e superficie). */
+  --marca: var(--marinho-900); /* Faixas e blocos de cor da marca. */
+  --sobre-marca: var(--branco); /* Texto e logotipo negativo sobre marca (15:1 ou mais). */
+  --destaque: var(--coral-500); /* Preenchimento de acento: botão principal, selo, um bloco por peça. */
+  --sobre-destaque: var(--marinho-900); /* Texto e ícones sobre destaque (5:1). */
+  --simbolo: var(--aco-400); /* Cor do símbolo (o raio) no logotipo colorido. */
+  --foco: var(--coral-600); /* Anel de foco de 2px, sólido, com 2px de folga (3:1 ou mais em todas as superfícies). */
+}
+[data-theme="escuro"] {
+  --fundo: var(--marinho-900);
+  --superficie: var(--marinho-950);
+  --texto: var(--branco);
+  --texto-suave: var(--marinho-300);
+  --texto-destaque: var(--coral-500);
+  --linha: var(--marinho-700);
+  --linha-forte: var(--marinho-500);
+  --marca: var(--marinho-950);
+  --sobre-marca: var(--branco);
+  --destaque: var(--coral-500);
+  --sobre-destaque: var(--marinho-900);
+  --simbolo: var(--aco-400);
+  --foco: var(--coral-500);
+}
+:root {
+  --espaco-1: 4px; /* Ajustes finos: ícone e texto. */
+  --espaco-2: 8px; /* Entre rótulo e título. */
+  --espaco-3: 12px; /* Entre itens de lista. */
+  --espaco-4: 16px; /* Respiro interno de botões e etiquetas. */
+  --espaco-5: 24px; /* Respiro interno de cartões; margem mínima de telas. */
+  --espaco-6: 32px; /* Entre blocos de conteúdo. */
+  --espaco-7: 48px; /* Entre seções; margem de slides. */
+  --espaco-8: 64px; /* Margens de capa e respiro do logotipo em peças grandes. */
+  --espaco-9: 96px; /* Aberturas e páginas de impacto. */
+  --raio-1: 2px; /* Arredondamento mínimo de cantos vivos, como as pontas das hastes do logotipo. */
+  --raio-2: 4px; /* Campos, etiquetas, miniaturas. */
+  --raio-3: 8px; /* Botões e cartões. */
+  --raio-4: 16px; /* Painéis e fotos grandes; o mesmo desenho dos cantos externos do S e do P. */
+  --chanfro-1: 8px; /* Etiquetas e botões. */
+  --chanfro-2: 16px; /* Cartões e molduras de foto. */
+  --chanfro-3: 32px; /* Blocos de cor e painéis grandes. */
+  --angulo-corte: 60deg; /* Só no logotipo, nos chanfros dos componentes e no acento dos ícones. Inclina para frente (/). */
+  --angulo-diagonal: 45deg; /* Arestas e facetas das ilustrações e dos grafismos, e a direção da sombra (para baixo e para a esquerda). Nunca misture com o corte de 60° no mesmo grafismo. O pattern é curvo e não usa esta diagonal. */
+  --font-display: "Ridley Grotesk", Arial, sans-serif;
+  --font-texto: "Ridley Grotesk", Arial, sans-serif;
+  --font-tecnica: "Ridley Grotesk", Arial, sans-serif;
+  --text-display: 800 72px/72px var(--font-display); /* Uma frase por peça: capas, paredes, abertura de apresentação. */
+  --text-titulo-1: 800 48px/52px var(--font-display); /* Título de página, folder, slide. */
+  --text-titulo-2: 700 32px/38px var(--font-display); /* Seções. */
+  --text-titulo-3: 700 24px/30px var(--font-display); /* Subtítulos, títulos de cartão. */
+  --text-numero: 700 56px/56px var(--font-display); /* Indicadores e metas. Use algarismos tabulares (font-variant-numeric: tabular-nums). */
+  --text-rotulo: 700 13px/16px var(--font-display); /* Rótulos e sobretítulos em CAIXA ALTA, como VENDAS no logotipo. Em coral sobre marinho ou texto-destaque sobre branco. */
+  --text-corpo-grande: 400 20px/30px var(--font-texto); /* Abertura de texto, citações, slides. Em telas grandes pode usar o peso 300 (Light). */
+  --text-corpo: 400 16px/24px var(--font-texto); /* Texto corrido em telas e impressos (impresso: 10–11 pt). */
+  --text-corpo-forte: 600 16px/24px var(--font-texto); /* Ênfase dentro do texto e rótulos de botão. */
+  --text-legenda: 500 13px/18px var(--font-texto); /* Legendas, notas, rodapés. */
+  --text-tecnico: 600 12px/16px var(--font-tecnica); /* Especificações, medidas, numeração de peças e etiquetas técnicas, em CAIXA ALTA. */
+}
+.display {
+  font-family: var(--font-display);
+  font-size: 72px;
+  line-height: 72px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.titulo-1 {
+  font-family: var(--font-display);
+  font-size: 48px;
+  line-height: 52px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+.titulo-2 {
+  font-family: var(--font-display);
+  font-size: 32px;
+  line-height: 38px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.titulo-3 {
+  font-family: var(--font-display);
+  font-size: 24px;
+  line-height: 30px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.numero {
+  font-family: var(--font-display);
+  font-size: 56px;
+  line-height: 56px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.rotulo {
+  font-family: var(--font-display);
+  font-size: 13px;
+  line-height: 16px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+}
+.corpo-grande {
+  font-family: var(--font-texto);
+  font-size: 20px;
+  line-height: 30px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.corpo {
+  font-family: var(--font-texto);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.corpo-forte {
+  font-family: var(--font-texto);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.legenda {
+  font-family: var(--font-texto);
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.tecnico {
+  font-family: var(--font-tecnica);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+@font-face {
+  font-family: "Ridley Grotesk";
+  src: url("fonts/Ridley_Grotesk_Thin.otf") format("opentype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ridley Grotesk";
+  src: url("fonts/Ridley_Grotesk_UltraLight.otf") format("opentype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ridley Grotesk";
+  src: url("fonts/Ridley_Grotesk_Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ridley Grotesk";
+  src: url("fonts/Ridley_Grotesk_Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ridley Grotesk";
+  src: url("fonts/Ridley_Grotesk_Medium_Italic.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ridley Grotesk";
+  src: url("fonts/Ridley_Grotesk_Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ridley Grotesk";
+  src: url("fonts/Ridley_Grotesk_SemiBold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ridley Grotesk";
+  src: url("fonts/Ridley_Grotesk_Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ridley Grotesk";
+  src: url("fonts/Ridley_Grotesk_ExtraBold.otf") format("opentype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ridley Grotesk";
+  src: url("fonts/Ridley_Grotesk_Black.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

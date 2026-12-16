@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 81" width="80mm" height="81mm" role="img" aria-label="Pattern SPL Vendas, recorte ampliado marinho">
+<title>Pattern SPL Vendas, recorte ampliado marinho</title>
+<rect id="fundo" x="0" y="0" width="80" height="81" fill="#072455"></rect>
+<path id="eco" fill="#01143A" d="M40 14H33A13 13 0 0 1 21.742 7.5H20V8.5A13 13 0 0 0 33 21.5H40ZM80 14H73A13 13 0 0 1 61.742 7.5H60V8.5A13 13 0 0 0 73 21.5H80ZM40 54.5H33A13 13 0 0 1 21.742 48H20V49A13 13 0 0 0 33 62H40ZM80 54.5H73A13 13 0 0 1 61.742 48H60V49A13 13 0 0 0 73 62H80Z"></path>
+<path id="eco-azul" fill="#149CD8" d="M40 54.5H47A13 13 0 0 0 58.258 48H60V49A13 13 0 0 1 47 62H40Z"></path>
+<path id="pecas-sombra" fill="#01143A" d="M0 40.5H20V41.5A13 13 0 0 1 7 54.5H0ZM0 62H7A13 13 0 0 1 20 75V81H0ZM40 40.5H60V41.5A13 13 0 0 1 47 54.5H40ZM40 62H47A13 13 0 0 1 60 75V81H40Z"></path>
+<path id="pecas-azul" fill="#149CD8" d="M0 0H20V1A13 13 0 0 1 7 14H0ZM0 21.5H7A13 13 0 0 1 20 34.5V40.5H0ZM40 0H60V1A13 13 0 0 1 47 14H40ZM20 40.5H40V54.5H33A13 13 0 0 1 20 41.5ZM73 62H80V81H60V75A13 13 0 0 1 73 62Z"></path>
+<path id="pecas-contraste" fill="#D7DAD9" d="M20 0H40V14H33A13 13 0 0 1 20 1ZM33 21.5H40V40.5H20V34.5A13 13 0 0 1 33 21.5ZM33 62H40V81H20V75A13 13 0 0 1 33 62Z"></path>
+<path id="pecas-acento" fill="#EC6D5D" d="M73 21.5H80V40.5H60V34.5A13 13 0 0 1 73 21.5Z"></path>
+</svg>

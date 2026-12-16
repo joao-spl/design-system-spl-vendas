@@ -1,0 +1,93 @@
+/* SPL Vendas — utilitários de marca e o layout das vitrines.
+   Valores vêm dos tokens (tokens.css); o segundo argumento de cada var() só vale se o token faltar. */
+
+/* ---------- utilitários de marca ---------- */
+
+/* Rótulo em caixa alta, como VENDAS no logotipo */
+.spl-rotulo {
+  font-family: var(--font-display, "Ridley Grotesk", Arial, sans-serif);
+  font-size: 13px; line-height: 16px; font-weight: 700;
+  letter-spacing: .18em; text-transform: uppercase;
+  color: var(--texto-destaque, #b74539);
+}
+
+/* Corte a 60° no canto inferior direito. Ajuste o tamanho com --spl-chanfro. */
+.spl-corte {
+  --spl-chanfro: var(--chanfro-2, 16px);
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--spl-chanfro)),
+                     calc(100% - var(--spl-chanfro) * .57735) 100%, 0 100%);
+}
+.spl-corte-1 { --spl-chanfro: var(--chanfro-1, 8px); }
+.spl-corte-3 { --spl-chanfro: var(--chanfro-3, 32px); }
+
+/* Número de destaque com algarismos tabulares */
+.spl-numero {
+  font-family: var(--font-display, "Ridley Grotesk", Arial, sans-serif);
+  font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -.01em;
+  color: var(--texto-destaque, #b74539);
+}
+
+/* ---------- vitrines (previews) ---------- */
+html, body { margin: 0; }
+body {
+  background: var(--fundo, #ffffff); color: var(--texto, #072455);
+  font-family: var(--font-texto, "Ridley Grotesk", Arial, sans-serif);
+  font-size: 16px; line-height: 24px;
+  -webkit-font-smoothing: antialiased;
+}
+.ds-page { padding: var(--espaco-7, 48px) var(--espaco-7, 48px) var(--espaco-8, 64px); box-sizing: border-box; width: 960px; }
+.ds-head { margin-bottom: var(--espaco-6, 32px); max-width: 720px; }
+.ds-head h1 {
+  margin: var(--espaco-2, 8px) 0 var(--espaco-3, 12px);
+  font-family: var(--font-display, "Ridley Grotesk", Arial, sans-serif); font-weight: 800;
+  font-size: 48px; line-height: 52px; letter-spacing: -.01em;
+}
+.ds-head p { margin: 0; font-size: 18px; line-height: 28px; color: var(--texto-suave, #5b5e5d); }
+.ds-section { margin-top: var(--espaco-8, 64px); }
+.ds-section > h2 {
+  margin: var(--espaco-2, 8px) 0 var(--espaco-5, 24px);
+  font-family: var(--font-display, "Ridley Grotesk", Arial, sans-serif); font-weight: 700;
+  font-size: 28px; line-height: 34px;
+}
+.ds-section > p.ds-lead { margin: calc(var(--espaco-3, 12px) * -1) 0 var(--espaco-5, 24px); color: var(--texto-suave, #5b5e5d); max-width: 720px; }
+.ds-grid { display: grid; gap: var(--espaco-4, 16px); }
+.ds-g2 { grid-template-columns: repeat(2, 1fr); }
+.ds-g3 { grid-template-columns: repeat(3, 1fr); }
+.ds-g4 { grid-template-columns: repeat(4, 1fr); }
+.ds-g6 { grid-template-columns: repeat(6, 1fr); }
+.ds-tile {
+  position: relative; display: flex; align-items: center; justify-content: center;
+  border-radius: var(--raio-3, 8px); overflow: hidden;
+  border: 1px solid var(--linha, #d7dad9); box-sizing: border-box;
+}
+.ds-tile svg { display: block; }
+.ds-cap { margin-top: var(--espaco-2, 8px); }
+.ds-cap b {
+  display: block; font-weight: 600; font-size: 15px; line-height: 20px; color: var(--texto, #072455);
+}
+.ds-cap span { display: block; font-size: 13px; line-height: 18px; color: var(--texto-suave, #5b5e5d); }
+.ds-tech {
+  font-family: var(--font-tecnica, "Ridley Grotesk", Arial, sans-serif);
+  font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--texto-suave, #5b5e5d);
+}
+.ds-bg-branco { background: #ffffff; }
+.ds-bg-aco50 { background: var(--aco-50, #f5f7f7); }
+.ds-bg-marinho { background: var(--marinho-900, #072455); border-color: var(--marinho-900, #072455); }
+.ds-bg-marinho950 { background: var(--marinho-950, #01143a); border-color: var(--marinho-950, #01143a); }
+.ds-bg-coral { background: var(--coral-500, #ec6d5d); border-color: var(--coral-500, #ec6d5d); }
+.ds-dont { position: relative; }
+.ds-dont::after {
+  content: ""; position: absolute; top: 10px; right: 10px; width: 22px; height: 22px;
+  background:
+    linear-gradient(45deg, transparent 44%, var(--coral-600, #d35749) 44%, var(--coral-600, #d35749) 56%, transparent 56%),
+    linear-gradient(-45deg, transparent 44%, var(--coral-600, #d35749) 44%, var(--coral-600, #d35749) 56%, transparent 56%);
+}
+.ds-table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 22px; }
+.ds-table th {
+  text-align: left; padding: 10px 12px; border-bottom: 2px solid var(--texto, #072455);
+  font-family: var(--font-tecnica, "Ridley Grotesk", Arial, sans-serif);
+  font-size: 12px; letter-spacing: .08em; text-transform: uppercase; font-weight: 600;
+}
+.ds-table td { padding: 10px 12px; border-bottom: 1px solid var(--linha, #d7dad9); vertical-align: middle; }
+.ds-note { font-size: 14px; line-height: 20px; color: var(--texto-suave, #5b5e5d); }

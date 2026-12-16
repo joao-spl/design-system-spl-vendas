@@ -1,0 +1,4700 @@
+{
+  "manifestVersion": 3,
+  "name": "SPL Vendas",
+  "namespace": "SPLVendas",
+  "files": [
+    "assets/Grafismos/README.md",
+    "assets/Icones-comerciais-negativo/README.md",
+    "assets/Icones-comerciais/README.md",
+    "assets/Icones-negativo/README.md",
+    "assets/Icones-solidos-negativo/README.md",
+    "assets/Icones-solidos/README.md",
+    "assets/Icones/README.md",
+    "assets/Ilustracoes-negativo/README.md",
+    "assets/Ilustracoes-pattern-negativo/README.md",
+    "assets/Ilustracoes-pattern/README.md",
+    "assets/Ilustracoes-sem-sombra-negativo/README.md",
+    "assets/Ilustracoes-sem-sombra/README.md",
+    "assets/Ilustracoes/README.md",
+    "assets/Logos/README.md",
+    "assets/Pattern-comercial/README.md",
+    "assets/Pattern-institucional-ilustrado/README.md",
+    "assets/Pattern-institucional-modulos/README.md",
+    "assets/Pattern-institucional-simbolo/README.md",
+    "assets/Pattern-institucional/README.md",
+    "assets/Pattern/README.md",
+    "components/Aplicacoes/README.md",
+    "components/Grafismos/README.md",
+    "components/Icones/README.md",
+    "components/Ilustracoes/README.md",
+    "components/Logo/README.md",
+    "components/Pattern/README.md",
+    "components/PatternInstitucional/README.md",
+    "components/bundle.css",
+    "fonts/Ridley_Grotesk_Black.otf",
+    "fonts/Ridley_Grotesk_Bold.otf",
+    "fonts/Ridley_Grotesk_ExtraBold.otf",
+    "fonts/Ridley_Grotesk_Light.otf",
+    "fonts/Ridley_Grotesk_Medium.otf",
+    "fonts/Ridley_Grotesk_Medium_Italic.otf",
+    "fonts/Ridley_Grotesk_Regular.otf",
+    "fonts/Ridley_Grotesk_SemiBold.otf",
+    "fonts/Ridley_Grotesk_Thin.otf",
+    "fonts/Ridley_Grotesk_UltraLight.otf",
+    "tokens.css"
+  ],
+  "libraries": [],
+  "components": [
+    {
+      "name": "Aplicacoes",
+      "group": "Aplicações",
+      "summary": "Exemplos de aplicação em paredes (recepção e sala comercial), papelaria (cartão, crachá, papel timbrado), capa de apresentação e roll-up.",
+      "page": true
+    },
+    {
+      "name": "Grafismos",
+      "group": "Elementos de apoio",
+      "summary": "Faixa 45°, bloco facetado, moldura com sombra e marcador, na mesma linguagem das ilustrações.",
+      "page": true
+    },
+    {
+      "name": "Icones",
+      "group": "Elementos de apoio",
+      "summary": "Duas famílias de ícones com o mesmo desenho, em dois estilos: 18 peças de máquina para o processo comercial e 21 ícones comerciais para o dia a dia de vendas,…",
+      "page": true
+    },
+    {
+      "name": "Ilustracoes",
+      "group": "Elementos de apoio",
+      "summary": "Doze ilustrações comerciais na linguagem da referência: grade de 12 × 12, facetas em marinho e azul, um coral por ilustração e a sombra cinza a 45°.",
+      "page": true
+    },
+    {
+      "name": "Logo",
+      "group": "Identidade",
+      "summary": "Versões do logotipo, símbolo, área de proteção, tamanhos mínimos e usos incorretos.",
+      "page": true
+    },
+    {
+      "name": "Pattern",
+      "group": "Pattern",
+      "summary": "O pattern SPL: peças de canto arredondado em colunas, cada uma com um eco logo abaixo, num módulo contínuo de 16 colunas e 4 faixas, em quatro versões de cor e…",
+      "page": true
+    },
+    {
+      "name": "PatternInstitucional",
+      "group": "Pattern",
+      "summary": "O pattern institucional da SPL Vendas: peças geométricas encaixadas numa grade quadrada, num módulo contínuo de 12 × 6, em quatro versões de cor, três derivaçõ…",
+      "page": true
+    }
+  ],
+  "assetGroups": [
+    {
+      "name": "Logos",
+      "tile": "l",
+      "order": [
+        "spl-vendas-cor.svg",
+        "spl-vendas-negativo.svg",
+        "spl-vendas-marinho.svg",
+        "spl-vendas-branco.svg",
+        "spl-vendas-preto.svg",
+        "spl-simbolo-aco.svg",
+        "spl-simbolo-marinho.svg",
+        "spl-simbolo-branco.svg",
+        "spl-avatar.svg"
+      ],
+      "files": [
+        {
+          "path": "assets/Logos/spl-vendas-cor.svg",
+          "id": "b7a4a5776940afdcc1bce9fb2d65971d"
+        },
+        {
+          "path": "assets/Logos/spl-vendas-negativo.svg",
+          "id": "0f738f918d0d32b740fea3aeff7efabd"
+        },
+        {
+          "path": "assets/Logos/spl-vendas-marinho.svg",
+          "id": "22083905ca30e345d74075ba5b96d270"
+        },
+        {
+          "path": "assets/Logos/spl-vendas-branco.svg",
+          "id": "b1489d60f60593a20b522ebda17d482f"
+        },
+        {
+          "path": "assets/Logos/spl-vendas-preto.svg",
+          "id": "21b7e217023a9233997546dcc7aff26f"
+        },
+        {
+          "path": "assets/Logos/spl-simbolo-aco.svg",
+          "id": "425e399d61eb36fc3eed08d5d0d62d2e"
+        },
+        {
+          "path": "assets/Logos/spl-simbolo-marinho.svg",
+          "id": "e0d48267e19474578c88acb7de74689f"
+        },
+        {
+          "path": "assets/Logos/spl-simbolo-branco.svg",
+          "id": "a83376559a0eb5d7750953391d0a9624"
+        },
+        {
+          "path": "assets/Logos/spl-avatar.svg",
+          "id": "1a48b5baa12f32add90478d1ed5c6013"
+        }
+      ]
+    },
+    {
+      "name": "Icones",
+      "tile": "s",
+      "order": [
+        "ima.svg",
+        "funil.svg",
+        "valvula.svg",
+        "termometro.svg",
+        "engrenagem.svg",
+        "engrenagens.svg",
+        "esteira.svg",
+        "pistao.svg",
+        "alavanca.svg",
+        "manometro.svg",
+        "painel.svg",
+        "cronometro.svg",
+        "chave.svg",
+        "porca.svg",
+        "partida.svg",
+        "energia.svg",
+        "braco.svg",
+        "moeda.svg"
+      ],
+      "files": [
+        {
+          "path": "assets/Icones/ima.svg",
+          "id": "38b6e463dc2edf20886dcb7fe5b42fa8"
+        },
+        {
+          "path": "assets/Icones/funil.svg",
+          "id": "7bd9e152ecb343c22f63deb93ca82e1d"
+        },
+        {
+          "path": "assets/Icones/valvula.svg",
+          "id": "76ccc4fc0b811e9a4fc5516b94f02b5a"
+        },
+        {
+          "path": "assets/Icones/termometro.svg",
+          "id": "0a2064656cdadc788ea0ff4e0d43da0a"
+        },
+        {
+          "path": "assets/Icones/engrenagem.svg",
+          "id": "486050e00ac1e7ff229af745f22972e8"
+        },
+        {
+          "path": "assets/Icones/engrenagens.svg",
+          "id": "ae85d4f7c37254e4ff9ea893027fe1b0"
+        },
+        {
+          "path": "assets/Icones/esteira.svg",
+          "id": "85c6c47a639a557ebcefb37efc95221f"
+        },
+        {
+          "path": "assets/Icones/pistao.svg",
+          "id": "03eef350454f30977fe4f3e6adaeabd2"
+        },
+        {
+          "path": "assets/Icones/alavanca.svg",
+          "id": "6f24ba16b16a93a63def93441a933582"
+        },
+        {
+          "path": "assets/Icones/manometro.svg",
+          "id": "a95742f2686182c85f4383b2bf43fdc1"
+        },
+        {
+          "path": "assets/Icones/painel.svg",
+          "id": "d971b65280c446b43c81f6455db9c590"
+        },
+        {
+          "path": "assets/Icones/cronometro.svg",
+          "id": "da7e9b988be5d9680c00f9c97d116c39"
+        },
+        {
+          "path": "assets/Icones/chave.svg",
+          "id": "e0efd2d2ff9855057222248973da5b7b"
+        },
+        {
+          "path": "assets/Icones/porca.svg",
+          "id": "23531a69c483afb80ac01079f30b378e"
+        },
+        {
+          "path": "assets/Icones/partida.svg",
+          "id": "1aa62ffb19edd8ec55ac25f25e281e17"
+        },
+        {
+          "path": "assets/Icones/energia.svg",
+          "id": "c165c5abf78fa410b786111f2b5d37df"
+        },
+        {
+          "path": "assets/Icones/braco.svg",
+          "id": "6684c690ab888baa2950c20c9d7e72c4"
+        },
+        {
+          "path": "assets/Icones/moeda.svg",
+          "id": "1fb463f03e58eeee4f1f2ca9442805e8"
+        }
+      ]
+    },
+    {
+      "name": "Icones-negativo",
+      "tile": "s",
+      "order": [
+        "ima.svg",
+        "funil.svg",
+        "valvula.svg",
+        "termometro.svg",
+        "engrenagem.svg",
+        "engrenagens.svg",
+        "esteira.svg",
+        "pistao.svg",
+        "alavanca.svg",
+        "manometro.svg",
+        "painel.svg",
+        "cronometro.svg",
+        "chave.svg",
+        "porca.svg",
+        "partida.svg",
+        "energia.svg",
+        "braco.svg",
+        "moeda.svg"
+      ],
+      "files": [
+        {
+          "path": "assets/Icones-negativo/ima.svg",
+          "id": "410599aa74efc9d8cc20009c6b5ab37f"
+        },
+        {
+          "path": "assets/Icones-negativo/funil.svg",
+          "id": "1a0f646b2f5de854e9dac93b691f7698"
+        },
+        {
+          "path": "assets/Icones-negativo/valvula.svg",
+          "id": "ea563ba37b1af4c09b943d1118776392"
+        },
+        {
+          "path": "assets/Icones-negativo/termometro.svg",
+          "id": "2bb9bf91e02ddc53a402653c43786d5b"
+        },
+        {
+          "path": "assets/Icones-negativo/engrenagem.svg",
+          "id": "a0ddc18b41a6a8eb906e738c28c24ce2"
+        },
+        {
+          "path": "assets/Icones-negativo/engrenagens.svg",
+          "id": "468b396075ce45a86e62124ba864fb47"
+        },
+        {
+          "path": "assets/Icones-negativo/esteira.svg",
+          "id": "0a88a3e87324ab1f871145a178f5f46b"
+        },
+        {
+          "path": "assets/Icones-negativo/pistao.svg",
+          "id": "a7f84ed06c715087ceb5ceabfa26d02b"
+        },
+        {
+          "path": "assets/Icones-negativo/alavanca.svg",
+          "id": "456bcd235ad6451e78f363493f355da0"
+        },
+        {
+          "path": "assets/Icones-negativo/manometro.svg",
+          "id": "ba4977b6f4d79afff7ba7b4b3e35b588"
+        },
+        {
+          "path": "assets/Icones-negativo/painel.svg",
+          "id": "0798e4dde444fd30f418391c581353c2"
+        },
+        {
+          "path": "assets/Icones-negativo/cronometro.svg",
+          "id": "fe664698f26846476f8a7415657126d6"
+        },
+        {
+          "path": "assets/Icones-negativo/chave.svg",
+          "id": "56516d5cbe862b86da34bf9a72f54f0d"
+        },
+        {
+          "path": "assets/Icones-negativo/porca.svg",
+          "id": "561e4edd3f27f2a070e5ad99b62ce02b"
+        },
+        {
+          "path": "assets/Icones-negativo/partida.svg",
+          "id": "11b135d1473f7f0900680c80ddda398a"
+        },
+        {
+          "path": "assets/Icones-negativo/energia.svg",
+          "id": "97df6fea5e891f2ea1faf500cd7daff2"
+        },
+        {
+          "path": "assets/Icones-negativo/braco.svg",
+          "id": "7eff7840a1568ff60051ac6d512e4a6c"
+        },
+        {
+          "path": "assets/Icones-negativo/moeda.svg",
+          "id": "d8173753a198308bb3be955961685a35"
+        }
+      ]
+    },
+    {
+      "name": "Icones-comerciais",
+      "tile": "s",
+      "order": [
+        "cliente.svg",
+        "equipe.svg",
+        "conversa.svg",
+        "contato.svg",
+        "email.svg",
+        "agenda.svg",
+        "localizacao.svg",
+        "rota.svg",
+        "loja.svg",
+        "carrinho.svg",
+        "financeiro.svg",
+        "carteira.svg",
+        "pagamento.svg",
+        "comissao.svg",
+        "contrato.svg",
+        "meta.svg",
+        "crescimento.svg",
+        "grafico.svg",
+        "trofeu.svg",
+        "foguete.svg",
+        "tempo.svg"
+      ],
+      "files": [
+        {
+          "path": "assets/Icones-comerciais/cliente.svg",
+          "id": "d513283e34969558d3ee1d3baa114e72"
+        },
+        {
+          "path": "assets/Icones-comerciais/equipe.svg",
+          "id": "24182af08d5878752acf594602036aaf"
+        },
+        {
+          "path": "assets/Icones-comerciais/conversa.svg",
+          "id": "a3592b741fc92fa15e85d590bae5326e"
+        },
+        {
+          "path": "assets/Icones-comerciais/contato.svg",
+          "id": "8f395dcb24dfbc14e573b83abcffa433"
+        },
+        {
+          "path": "assets/Icones-comerciais/email.svg",
+          "id": "fc5d219ed6e1e128fd1e5ea0535242ab"
+        },
+        {
+          "path": "assets/Icones-comerciais/agenda.svg",
+          "id": "8ba67ef32c12b9767f8d0cb3f985d772"
+        },
+        {
+          "path": "assets/Icones-comerciais/localizacao.svg",
+          "id": "1f5e7851264f023f01daf8cdb96a06ca"
+        },
+        {
+          "path": "assets/Icones-comerciais/rota.svg",
+          "id": "12e208c013017a716272b83c86a549f2"
+        },
+        {
+          "path": "assets/Icones-comerciais/loja.svg",
+          "id": "7cc35441d6c2b9c66411821fb4138c66"
+        },
+        {
+          "path": "assets/Icones-comerciais/carrinho.svg",
+          "id": "1e122eb51a0456e589d5be934d3d3039"
+        },
+        {
+          "path": "assets/Icones-comerciais/financeiro.svg",
+          "id": "2081ee6f020b2720a4044ab75c7391fc"
+        },
+        {
+          "path": "assets/Icones-comerciais/carteira.svg",
+          "id": "747bf538ca584bee5988d0d795677c9e"
+        },
+        {
+          "path": "assets/Icones-comerciais/pagamento.svg",
+          "id": "9b7e391c39ff0d4269b2d8a975ae4db7"
+        },
+        {
+          "path": "assets/Icones-comerciais/comissao.svg",
+          "id": "66bc04464e56a12bd1305900fa533bec"
+        },
+        {
+          "path": "assets/Icones-comerciais/contrato.svg",
+          "id": "a5c043f007190d65e72b8bf7ab6638e0"
+        },
+        {
+          "path": "assets/Icones-comerciais/meta.svg",
+          "id": "6993ba57c5adebc25c2a5594dd67cd10"
+        },
+        {
+          "path": "assets/Icones-comerciais/crescimento.svg",
+          "id": "79a444637cbe027dcf07b35d83735198"
+        },
+        {
+          "path": "assets/Icones-comerciais/grafico.svg",
+          "id": "aab165c5978ce853569ac32fbd6a6da0"
+        },
+        {
+          "path": "assets/Icones-comerciais/trofeu.svg",
+          "id": "0cc8a9e68c9dbb0d057958454bf3daca"
+        },
+        {
+          "path": "assets/Icones-comerciais/foguete.svg",
+          "id": "0d3e4ab0b8b3779741c0b079a214b4cc"
+        },
+        {
+          "path": "assets/Icones-comerciais/tempo.svg",
+          "id": "6808951e6c67edf1070f321a50cb6e2b"
+        }
+      ]
+    },
+    {
+      "name": "Icones-comerciais-negativo",
+      "tile": "s",
+      "order": [
+        "cliente.svg",
+        "equipe.svg",
+        "conversa.svg",
+        "contato.svg",
+        "email.svg",
+        "agenda.svg",
+        "localizacao.svg",
+        "rota.svg",
+        "loja.svg",
+        "carrinho.svg",
+        "financeiro.svg",
+        "carteira.svg",
+        "pagamento.svg",
+        "comissao.svg",
+        "contrato.svg",
+        "meta.svg",
+        "crescimento.svg",
+        "grafico.svg",
+        "trofeu.svg",
+        "foguete.svg",
+        "tempo.svg"
+      ],
+      "files": [
+        {
+          "path": "assets/Icones-comerciais-negativo/cliente.svg",
+          "id": "83b5b1b9b06d655af3b0c9264c3fa636"
+        },
+        {
+          "path": "assets/Icones-comerciais-negativo/equipe.svg",
+          "id": "9df61d2a3196b4a15bcc01dc9fc45ba3"
+        },
+        {
+          "path": "assets/Icones-comerciais-negativo/conversa.svg",
+          "id": "e5eb6a029a375d6d0f8231c7b14ace99"
+        },
+        {
+          "path": "assets/Icones-comerciais-negativo/contato.svg",
+          "id": "dae77f80335d69af9afe5d826faf0851"
+        },
+        {
+          "path": "assets/Icones-comerciais-negativo/email.svg",
+          "id": "28bc5622af449197f064da841e950928"
+        },
+        {
+          "path": "assets/Icones-comerciais-negativo/agenda.svg",
+          "id": "826b80d7c1cf69ac20e18724b0c2a951"
+        },
+        {
+          "path": "assets/Icones-comerciais-negativo/localizacao.svg",
+          "id": "dbed3727c89b7a81e104cacc60e24b3e"
+        },
+        {
+          "path": "assets/Icones-comerciais-negativo/rota.svg",
+          "id": "bee8e89acc58018c18debcfe97e2b8ce"
+        },
+        {
+          "path": "assets/Icones-comerciais-negativo/loja.svg",
+          "id": "8490213416a0c0a9a82a1d07a292b8f0"
+        },
+        {
+          "path": "assets/Icones-comerciais-negativo/carrinho.svg",
+          "id": "5b51cd5e89c1ad963d4c1a7939098a3a"
+        },
+        {
+          "path": "assets/Icones-comerciais-negativo/financeiro.svg",
+          "id": "cec526ecb589bcecc53260840c016491"
+        },
+        {
+          "path": "assets/Icones-comerciais-negativo/carteira.svg",
+          "id": "65e7528d59ddb0d9dab96178ea10e8d8"
+        },
+        {
+          "path": "assets/Icones-comerciais-negativo/pagamento.svg",
+          "id": "ddc1fad3131c4919c833c1d648f88f08"
+        },
+        {
+          "path": "assets/Icones-comerciais-negativo/comissao.svg",
+          "id": "4e2156073a6441105fb4fd411f9f3cb5"
+        },
+        {
+          "path": "assets/Icones-comerciais-negativo/contrato.svg",
+          "id": "68bad064adea26a5862d0f62f6368954"
+        },
+        {
+          "path": "assets/Icones-comerciais-negativo/meta.svg",
+          "id": "be4bb9d25c199dd0addee96d36c7fe45"
+        },
+        {
+          "path": "assets/Icones-comerciais-negativo/crescimento.svg",
+          "id": "ea789ebd5b79000951c0f17ee0a6ed86"
+        },
+        {
+          "path": "assets/Icones-comerciais-negativo/grafico.svg",
+          "id": "25b3caf4879b590dfdeaa0cd3ace1247"
+        },
+        {
+          "path": "assets/Icones-comerciais-negativo/trofeu.svg",
+          "id": "4b224c64a2ad4c2c62f9d02a6394bd59"
+        },
+        {
+          "path": "assets/Icones-comerciais-negativo/foguete.svg",
+          "id": "9e3c4462d2df14c38a8d3153c13bbc9f"
+        },
+        {
+          "path": "assets/Icones-comerciais-negativo/tempo.svg",
+          "id": "1ecd6379cec56a318dacdbbd0376fab8"
+        }
+      ]
+    },
+    {
+      "name": "Icones-solidos",
+      "tile": "s",
+      "order": [
+        "ima.svg",
+        "funil.svg",
+        "valvula.svg",
+        "termometro.svg",
+        "engrenagem.svg",
+        "engrenagens.svg",
+        "esteira.svg",
+        "pistao.svg",
+        "alavanca.svg",
+        "manometro.svg",
+        "painel.svg",
+        "cronometro.svg",
+        "chave.svg",
+        "porca.svg",
+        "partida.svg",
+        "energia.svg",
+        "braco.svg",
+        "moeda.svg",
+        "cliente.svg",
+        "equipe.svg",
+        "conversa.svg",
+        "contato.svg",
+        "email.svg",
+        "agenda.svg",
+        "localizacao.svg",
+        "rota.svg",
+        "loja.svg",
+        "carrinho.svg",
+        "financeiro.svg",
+        "carteira.svg",
+        "pagamento.svg",
+        "comissao.svg",
+        "contrato.svg",
+        "meta.svg",
+        "crescimento.svg",
+        "grafico.svg",
+        "trofeu.svg",
+        "foguete.svg",
+        "tempo.svg"
+      ],
+      "files": [
+        {
+          "path": "assets/Icones-solidos/ima.svg",
+          "id": "24e3b002cc2426630f83f65dd6a9aaf7"
+        },
+        {
+          "path": "assets/Icones-solidos/funil.svg",
+          "id": "04738a92004cc9ed97a693d74c878e0e"
+        },
+        {
+          "path": "assets/Icones-solidos/valvula.svg",
+          "id": "4084a0d2e395c8ace3b375323e1796d0"
+        },
+        {
+          "path": "assets/Icones-solidos/termometro.svg",
+          "id": "e114f5df8204b83bb7e93c2d124ea5c3"
+        },
+        {
+          "path": "assets/Icones-solidos/engrenagem.svg",
+          "id": "d958d51bf910c50d448e88cda9fadc65"
+        },
+        {
+          "path": "assets/Icones-solidos/engrenagens.svg",
+          "id": "3476bfdf7f9378e5af9ccd1388883e71"
+        },
+        {
+          "path": "assets/Icones-solidos/esteira.svg",
+          "id": "e2f262024879ae05a2335d0a4615e056"
+        },
+        {
+          "path": "assets/Icones-solidos/pistao.svg",
+          "id": "7e247152d02f53303e7a94527dc09842"
+        },
+        {
+          "path": "assets/Icones-solidos/alavanca.svg",
+          "id": "0982d4a8805b84a995897664c4a48368"
+        },
+        {
+          "path": "assets/Icones-solidos/manometro.svg",
+          "id": "cf9b2425a2e5fe7f616ac37a4658971a"
+        },
+        {
+          "path": "assets/Icones-solidos/painel.svg",
+          "id": "cc831b60426cec1789c50b7428d07f79"
+        },
+        {
+          "path": "assets/Icones-solidos/cronometro.svg",
+          "id": "f65e1220513afcf9bd72935ec91a8e04"
+        },
+        {
+          "path": "assets/Icones-solidos/chave.svg",
+          "id": "d28c0066db34e0348b1e81d95bb49cec"
+        },
+        {
+          "path": "assets/Icones-solidos/porca.svg",
+          "id": "7c772f1cb585665bdb00f4c9ab349412"
+        },
+        {
+          "path": "assets/Icones-solidos/partida.svg",
+          "id": "d68856816a55ee7ce06b980b85676f83"
+        },
+        {
+          "path": "assets/Icones-solidos/energia.svg",
+          "id": "2a2709d20e90261d8a04df4ed01ee896"
+        },
+        {
+          "path": "assets/Icones-solidos/braco.svg",
+          "id": "135491840cf35f89ca9fa250baba726d"
+        },
+        {
+          "path": "assets/Icones-solidos/moeda.svg",
+          "id": "df0eaf21c8cdd51bed5ff285cec1aaed"
+        },
+        {
+          "path": "assets/Icones-solidos/cliente.svg",
+          "id": "5b4a24d456ac46328d0544c65400fcd0"
+        },
+        {
+          "path": "assets/Icones-solidos/equipe.svg",
+          "id": "fcbe6647f717f17a1bce5fee83f28afe"
+        },
+        {
+          "path": "assets/Icones-solidos/conversa.svg",
+          "id": "0860fb95e7e6266f0ccf12b24e6bc240"
+        },
+        {
+          "path": "assets/Icones-solidos/contato.svg",
+          "id": "af96dfb9d1d61b5e1ea8f02018772dc7"
+        },
+        {
+          "path": "assets/Icones-solidos/email.svg",
+          "id": "0cca3f3db02c04985eb647f839be9fb6"
+        },
+        {
+          "path": "assets/Icones-solidos/agenda.svg",
+          "id": "e6cddb8b0172530a59e055fdb0d34825"
+        },
+        {
+          "path": "assets/Icones-solidos/localizacao.svg",
+          "id": "3c1474089b8f6c7ec6c2bcd4fb1c5b86"
+        },
+        {
+          "path": "assets/Icones-solidos/rota.svg",
+          "id": "01695c972683f871690ad01316a3f890"
+        },
+        {
+          "path": "assets/Icones-solidos/loja.svg",
+          "id": "c3bdbfb0854885edace285864947d435"
+        },
+        {
+          "path": "assets/Icones-solidos/carrinho.svg",
+          "id": "c98f9f257d22eafa494cbe5986ad8346"
+        },
+        {
+          "path": "assets/Icones-solidos/financeiro.svg",
+          "id": "9fd69362de292a512566af586fb056f4"
+        },
+        {
+          "path": "assets/Icones-solidos/carteira.svg",
+          "id": "bf0ad082c25202f8dc0b308105248f56"
+        },
+        {
+          "path": "assets/Icones-solidos/pagamento.svg",
+          "id": "7914ee0255916f0c6ed37008fd801194"
+        },
+        {
+          "path": "assets/Icones-solidos/comissao.svg",
+          "id": "5f1874713c90c8f84564c44575887e44"
+        },
+        {
+          "path": "assets/Icones-solidos/contrato.svg",
+          "id": "3c2436c83ac53f09489628fd9745133a"
+        },
+        {
+          "path": "assets/Icones-solidos/meta.svg",
+          "id": "0843251b57436e34607fbd0300fcef02"
+        },
+        {
+          "path": "assets/Icones-solidos/crescimento.svg",
+          "id": "0761b185cd95f3f441bbd8823a158754"
+        },
+        {
+          "path": "assets/Icones-solidos/grafico.svg",
+          "id": "c33551e7af8308e28acd0a3953a752c2"
+        },
+        {
+          "path": "assets/Icones-solidos/trofeu.svg",
+          "id": "0c3246441011aae651edd70d8cfecf0c"
+        },
+        {
+          "path": "assets/Icones-solidos/foguete.svg",
+          "id": "0c80de544c8712563f881da488803d4b"
+        },
+        {
+          "path": "assets/Icones-solidos/tempo.svg",
+          "id": "f8bd0073163f80d310b11f1416162726"
+        }
+      ]
+    },
+    {
+      "name": "Icones-solidos-negativo",
+      "tile": "s",
+      "order": [
+        "ima.svg",
+        "funil.svg",
+        "valvula.svg",
+        "termometro.svg",
+        "engrenagem.svg",
+        "engrenagens.svg",
+        "esteira.svg",
+        "pistao.svg",
+        "alavanca.svg",
+        "manometro.svg",
+        "painel.svg",
+        "cronometro.svg",
+        "chave.svg",
+        "porca.svg",
+        "partida.svg",
+        "energia.svg",
+        "braco.svg",
+        "moeda.svg",
+        "cliente.svg",
+        "equipe.svg",
+        "conversa.svg",
+        "contato.svg",
+        "email.svg",
+        "agenda.svg",
+        "localizacao.svg",
+        "rota.svg",
+        "loja.svg",
+        "carrinho.svg",
+        "financeiro.svg",
+        "carteira.svg",
+        "pagamento.svg",
+        "comissao.svg",
+        "contrato.svg",
+        "meta.svg",
+        "crescimento.svg",
+        "grafico.svg",
+        "trofeu.svg",
+        "foguete.svg",
+        "tempo.svg"
+      ],
+      "files": [
+        {
+          "path": "assets/Icones-solidos-negativo/ima.svg",
+          "id": "8a9cd88fce02a58728592bb1563e7991"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/funil.svg",
+          "id": "c88632d6a82851fed112eadf3d33416e"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/valvula.svg",
+          "id": "382fc676e0aa3846e05193d8b168ab48"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/termometro.svg",
+          "id": "b245e70c02de7fac7ee27df157b9da65"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/engrenagem.svg",
+          "id": "1a914ff8151463be995c45419b20b08a"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/engrenagens.svg",
+          "id": "038817ed130759a3b61fd1857dfd5c9e"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/esteira.svg",
+          "id": "a3b84d69147c5692fd5358cec9331fa8"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/pistao.svg",
+          "id": "b44a53f2ef59920bb8a5eed8a1df80f3"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/alavanca.svg",
+          "id": "e9fd7a131916cb5d54747ccfa67aa87d"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/manometro.svg",
+          "id": "1f660e805852c74762a1b9e885845f90"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/painel.svg",
+          "id": "9cef1c1e7e958868efd266acd5fd1972"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/cronometro.svg",
+          "id": "fb6488de0c1337595f2c69c1858b851f"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/chave.svg",
+          "id": "07edbdeb17f576fb882a1a5755871afa"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/porca.svg",
+          "id": "45e47ef961b464cdf6c12a9cf326a7b5"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/partida.svg",
+          "id": "f0471bff5b51efc64a078aa83b606804"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/energia.svg",
+          "id": "699a9090212dec68a3097af47eda842e"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/braco.svg",
+          "id": "2fc43ffd5ac49ea941c918140f4ce7ab"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/moeda.svg",
+          "id": "a21ed69180997b347f301ddb9dd10e9f"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/cliente.svg",
+          "id": "ef728762d640fee87a9ff14f8c59eb7b"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/equipe.svg",
+          "id": "fae7f3d21de920f852b05395a7de2fd6"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/conversa.svg",
+          "id": "8478d811367fb9d25107c35da1b0da91"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/contato.svg",
+          "id": "20a86069fd35991eda451c76c9a76166"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/email.svg",
+          "id": "e97571220876c769ebd5734b450972f9"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/agenda.svg",
+          "id": "570b01c482cb925e972947617e1c733e"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/localizacao.svg",
+          "id": "026cee536217f4d49f96b514988d05c4"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/rota.svg",
+          "id": "194e7e89e099dc326f050720962d6e39"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/loja.svg",
+          "id": "92473440bd638f6cfb544d557bab3b52"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/carrinho.svg",
+          "id": "b01bebfda1ff515250edea4dac8e0bb9"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/financeiro.svg",
+          "id": "db6c830d1aff645776d529d6caa381ac"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/carteira.svg",
+          "id": "37ebc48e9f5e1400e141f66b583a3bf0"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/pagamento.svg",
+          "id": "ab456cf148764f4b01cee5798c5539b6"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/comissao.svg",
+          "id": "85d0724c5fc7425c8ce8d5ac0456db1a"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/contrato.svg",
+          "id": "c634aa36b0e7813253a702a6cafaa9f7"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/meta.svg",
+          "id": "daa6b432518bcf4195c2d5cf5c6ba832"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/crescimento.svg",
+          "id": "5a8fd665713f24c1f66374b38ff7291f"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/grafico.svg",
+          "id": "500f3f771d1f5c59a47bd46a5993c14f"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/trofeu.svg",
+          "id": "6f37ba9cc936663a7a64f9a46a849df9"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/foguete.svg",
+          "id": "c28e6b404d574fb21ab65fd8111bdb8d"
+        },
+        {
+          "path": "assets/Icones-solidos-negativo/tempo.svg",
+          "id": "633064d0b05872b7f93c83c13b1fe39b"
+        }
+      ]
+    },
+    {
+      "name": "Ilustracoes",
+      "order": [
+        "foguete.svg",
+        "engrenagens.svg",
+        "alvo.svg",
+        "grafico.svg",
+        "funil.svg",
+        "ima.svg",
+        "trofeu.svg",
+        "moedas.svg",
+        "megafone.svg",
+        "maleta.svg",
+        "conversa.svg",
+        "localizacao.svg"
+      ],
+      "files": [
+        {
+          "path": "assets/Ilustracoes/foguete.svg",
+          "id": "8ed6f82d027d94ea73464fb9822283ad"
+        },
+        {
+          "path": "assets/Ilustracoes/engrenagens.svg",
+          "id": "54e6d664e7443f067c6e6c3c054b3041"
+        },
+        {
+          "path": "assets/Ilustracoes/alvo.svg",
+          "id": "455993cffb806d7ad22035b224ca3398"
+        },
+        {
+          "path": "assets/Ilustracoes/grafico.svg",
+          "id": "bf26cccdf26d0f99535d175a0e2b2452"
+        },
+        {
+          "path": "assets/Ilustracoes/funil.svg",
+          "id": "80d9cb3b48b3cd538b359f772780bc84"
+        },
+        {
+          "path": "assets/Ilustracoes/ima.svg",
+          "id": "76d8416c9155702f7d3e311073797c97"
+        },
+        {
+          "path": "assets/Ilustracoes/trofeu.svg",
+          "id": "815e089fc04fd3763fab7fd75c6f6f5f"
+        },
+        {
+          "path": "assets/Ilustracoes/moedas.svg",
+          "id": "ad1002442dac4e8088f3e04a7fc7eba1"
+        },
+        {
+          "path": "assets/Ilustracoes/megafone.svg",
+          "id": "12dcb8a56462ed3cd87f72fdd7fe702d"
+        },
+        {
+          "path": "assets/Ilustracoes/maleta.svg",
+          "id": "8ac68e646644d58a9467889999a82c5a"
+        },
+        {
+          "path": "assets/Ilustracoes/conversa.svg",
+          "id": "8dbcc59dc31f193dbfc68abfdbc2f2fb"
+        },
+        {
+          "path": "assets/Ilustracoes/localizacao.svg",
+          "id": "2c5ab37eae3dd92feb95ce3f43b83fe5"
+        }
+      ]
+    },
+    {
+      "name": "Ilustracoes-negativo",
+      "order": [
+        "foguete.svg",
+        "engrenagens.svg",
+        "alvo.svg",
+        "grafico.svg",
+        "funil.svg",
+        "ima.svg",
+        "trofeu.svg",
+        "moedas.svg",
+        "megafone.svg",
+        "maleta.svg",
+        "conversa.svg",
+        "localizacao.svg"
+      ],
+      "files": [
+        {
+          "path": "assets/Ilustracoes-negativo/foguete.svg",
+          "id": "dd648ce898302a48013f480af9ecf3fb"
+        },
+        {
+          "path": "assets/Ilustracoes-negativo/engrenagens.svg",
+          "id": "9d5d0cfa244807f462f09656c3648757"
+        },
+        {
+          "path": "assets/Ilustracoes-negativo/alvo.svg",
+          "id": "66a5c5c942e7598892882c727066d319"
+        },
+        {
+          "path": "assets/Ilustracoes-negativo/grafico.svg",
+          "id": "ff6cc8555ee07f174691eb8de308b028"
+        },
+        {
+          "path": "assets/Ilustracoes-negativo/funil.svg",
+          "id": "49e729c53f8c0086e6cd684814792605"
+        },
+        {
+          "path": "assets/Ilustracoes-negativo/ima.svg",
+          "id": "0f04cfafbdd9e2a0b4c97f5924c4beff"
+        },
+        {
+          "path": "assets/Ilustracoes-negativo/trofeu.svg",
+          "id": "33c347ab0d0d5a589db835a5a904f530"
+        },
+        {
+          "path": "assets/Ilustracoes-negativo/moedas.svg",
+          "id": "81a8079396bcea839ac2260dba928e44"
+        },
+        {
+          "path": "assets/Ilustracoes-negativo/megafone.svg",
+          "id": "68846bbfa9267a4f02bd04cbe4301e9e"
+        },
+        {
+          "path": "assets/Ilustracoes-negativo/maleta.svg",
+          "id": "9981d7019a6a1b78948bbb2b97500e33"
+        },
+        {
+          "path": "assets/Ilustracoes-negativo/conversa.svg",
+          "id": "7c87665f559c4cb2ae52f06adbc37ac1"
+        },
+        {
+          "path": "assets/Ilustracoes-negativo/localizacao.svg",
+          "id": "24cb1453724e49c8a7370d823d01bd04"
+        }
+      ]
+    },
+    {
+      "name": "Ilustracoes-sem-sombra",
+      "order": [
+        "foguete.svg",
+        "engrenagens.svg",
+        "alvo.svg",
+        "grafico.svg",
+        "funil.svg",
+        "ima.svg",
+        "trofeu.svg",
+        "moedas.svg",
+        "megafone.svg",
+        "maleta.svg",
+        "conversa.svg",
+        "localizacao.svg"
+      ],
+      "files": [
+        {
+          "path": "assets/Ilustracoes-sem-sombra/foguete.svg",
+          "id": "32e3a27fe5de43e9ec07d839d1dcdbd3"
+        },
+        {
+          "path": "assets/Ilustracoes-sem-sombra/engrenagens.svg",
+          "id": "9170a65b5ae366e9ae5f952c498868dd"
+        },
+        {
+          "path": "assets/Ilustracoes-sem-sombra/alvo.svg",
+          "id": "00c1ea513ee90acf604b6cd0cea9f40e"
+        },
+        {
+          "path": "assets/Ilustracoes-sem-sombra/grafico.svg",
+          "id": "a1ddc356f53b74a5cf7d4a7ccc2b1ada"
+        },
+        {
+          "path": "assets/Ilustracoes-sem-sombra/funil.svg",
+          "id": "9c0cab6c2e43987bbf4eff73defc1080"
+        },
+        {
+          "path": "assets/Ilustracoes-sem-sombra/ima.svg",
+          "id": "b22137434b8dcb79591f08cbc6128d04"
+        },
+        {
+          "path": "assets/Ilustracoes-sem-sombra/trofeu.svg",
+          "id": "f7d401f29817e155f493eb97579f90b9"
+        },
+        {
+          "path": "assets/Ilustracoes-sem-sombra/moedas.svg",
+          "id": "7da4ea91953c5ec5c827616490cfc02b"
+        },
+        {
+          "path": "assets/Ilustracoes-sem-sombra/megafone.svg",
+          "id": "941477d7bcbeb21f7f3b543e810cdf81"
+        },
+        {
+          "path": "assets/Ilustracoes-sem-sombra/maleta.svg",
+          "id": "6c9d91458010fb800bd7d5a7818a4096"
+        },
+        {
+          "path": "assets/Ilustracoes-sem-sombra/conversa.svg",
+          "id": "049fd8fb761d3282611ff93357b3d5c5"
+        },
+        {
+          "path": "assets/Ilustracoes-sem-sombra/localizacao.svg",
+          "id": "a5cde48d0f0f3bcf2cd21ae1a510ecb8"
+        }
+      ]
+    },
+    {
+      "name": "Ilustracoes-sem-sombra-negativo",
+      "order": [
+        "foguete.svg",
+        "engrenagens.svg",
+        "alvo.svg",
+        "grafico.svg",
+        "funil.svg",
+        "ima.svg",
+        "trofeu.svg",
+        "moedas.svg",
+        "megafone.svg",
+        "maleta.svg",
+        "conversa.svg",
+        "localizacao.svg"
+      ],
+      "files": [
+        {
+          "path": "assets/Ilustracoes-sem-sombra-negativo/foguete.svg",
+          "id": "db7ec30aa8750f9c8694880769020e48"
+        },
+        {
+          "path": "assets/Ilustracoes-sem-sombra-negativo/engrenagens.svg",
+          "id": "e4aa5f32c5d83fde3cc3465e7d1735cb"
+        },
+        {
+          "path": "assets/Ilustracoes-sem-sombra-negativo/alvo.svg",
+          "id": "4890468835354cca4cb0464aad5bb07f"
+        },
+        {
+          "path": "assets/Ilustracoes-sem-sombra-negativo/grafico.svg",
+          "id": "cdad7b752c30f7775df1745d7d3370ba"
+        },
+        {
+          "path": "assets/Ilustracoes-sem-sombra-negativo/funil.svg",
+          "id": "f571d156096d0569c9a29a9e9aeb31fb"
+        },
+        {
+          "path": "assets/Ilustracoes-sem-sombra-negativo/ima.svg",
+          "id": "cdf30f3de3b1857dea601a9067b1bd08"
+        },
+        {
+          "path": "assets/Ilustracoes-sem-sombra-negativo/trofeu.svg",
+          "id": "7e7e97200d5d0f0672db58e2e9b623c5"
+        },
+        {
+          "path": "assets/Ilustracoes-sem-sombra-negativo/moedas.svg",
+          "id": "03d8ba2e68da85d7d0e31a6a14df5c9b"
+        },
+        {
+          "path": "assets/Ilustracoes-sem-sombra-negativo/megafone.svg",
+          "id": "ac7bc0397cd92841179c788af0adb16b"
+        },
+        {
+          "path": "assets/Ilustracoes-sem-sombra-negativo/maleta.svg",
+          "id": "3e943254556f680288c540654fc0eea5"
+        },
+        {
+          "path": "assets/Ilustracoes-sem-sombra-negativo/conversa.svg",
+          "id": "b283d38b74c83f54d3350a88276cbfe1"
+        },
+        {
+          "path": "assets/Ilustracoes-sem-sombra-negativo/localizacao.svg",
+          "id": "5a2a5945647e93ddcdc88e68db1a0693"
+        }
+      ]
+    },
+    {
+      "name": "Ilustracoes-pattern",
+      "order": [
+        "foguete.svg",
+        "engrenagens.svg",
+        "alvo.svg",
+        "grafico.svg",
+        "funil.svg",
+        "ima.svg",
+        "trofeu.svg",
+        "moedas.svg",
+        "megafone.svg",
+        "maleta.svg",
+        "conversa.svg",
+        "localizacao.svg"
+      ],
+      "files": [
+        {
+          "path": "assets/Ilustracoes-pattern/foguete.svg",
+          "id": "b3fec7570c15bf464ca45ac7dcaa294c"
+        },
+        {
+          "path": "assets/Ilustracoes-pattern/engrenagens.svg",
+          "id": "54bd477ed2fc1ba82e4e0991a8c17833"
+        },
+        {
+          "path": "assets/Ilustracoes-pattern/alvo.svg",
+          "id": "309bd945a47675340a527beb5e0892d5"
+        },
+        {
+          "path": "assets/Ilustracoes-pattern/grafico.svg",
+          "id": "755399be36c3bf029baadd6e35c93dca"
+        },
+        {
+          "path": "assets/Ilustracoes-pattern/funil.svg",
+          "id": "866e0e482d658f7af057f898fe87d87a"
+        },
+        {
+          "path": "assets/Ilustracoes-pattern/ima.svg",
+          "id": "8924d39cd74c86530b8fd612dbbb8dc5"
+        },
+        {
+          "path": "assets/Ilustracoes-pattern/trofeu.svg",
+          "id": "bb6695437df868966a036b25213ec8cd"
+        },
+        {
+          "path": "assets/Ilustracoes-pattern/moedas.svg",
+          "id": "e53925f78f78ba7d8878c9f3c06bcf5f"
+        },
+        {
+          "path": "assets/Ilustracoes-pattern/megafone.svg",
+          "id": "5f675f42352ab0a5debd9d723cb5e69d"
+        },
+        {
+          "path": "assets/Ilustracoes-pattern/maleta.svg",
+          "id": "186b0313b37e769f3b9f1343bfcaefee"
+        },
+        {
+          "path": "assets/Ilustracoes-pattern/conversa.svg",
+          "id": "fd408a4024beb6c55d84594ceae4351a"
+        },
+        {
+          "path": "assets/Ilustracoes-pattern/localizacao.svg",
+          "id": "7537ddf62ae3c3ad979674fb137b89cd"
+        }
+      ]
+    },
+    {
+      "name": "Ilustracoes-pattern-negativo",
+      "order": [
+        "foguete.svg",
+        "engrenagens.svg",
+        "alvo.svg",
+        "grafico.svg",
+        "funil.svg",
+        "ima.svg",
+        "trofeu.svg",
+        "moedas.svg",
+        "megafone.svg",
+        "maleta.svg",
+        "conversa.svg",
+        "localizacao.svg"
+      ],
+      "files": [
+        {
+          "path": "assets/Ilustracoes-pattern-negativo/foguete.svg",
+          "id": "0932ba3879a031e44fc7c1448d41ea23"
+        },
+        {
+          "path": "assets/Ilustracoes-pattern-negativo/engrenagens.svg",
+          "id": "12a23f9f761305ea70aa72abd46d37ec"
+        },
+        {
+          "path": "assets/Ilustracoes-pattern-negativo/alvo.svg",
+          "id": "289e92230d9160ff51e2ec56bc55160f"
+        },
+        {
+          "path": "assets/Ilustracoes-pattern-negativo/grafico.svg",
+          "id": "718159c08e2c7ab5b71b9fdc9cb92a6b"
+        },
+        {
+          "path": "assets/Ilustracoes-pattern-negativo/funil.svg",
+          "id": "bc2cfc6a66c06f1f06670518cfa1db33"
+        },
+        {
+          "path": "assets/Ilustracoes-pattern-negativo/ima.svg",
+          "id": "1956aa7bbcfd12ed495513acfa51c16f"
+        },
+        {
+          "path": "assets/Ilustracoes-pattern-negativo/trofeu.svg",
+          "id": "80b6376e72851095ea74b056de44aca2"
+        },
+        {
+          "path": "assets/Ilustracoes-pattern-negativo/moedas.svg",
+          "id": "02e320b3546e3e5f87bc1502b36013ec"
+        },
+        {
+          "path": "assets/Ilustracoes-pattern-negativo/megafone.svg",
+          "id": "0df44c5b21c6340615176f74f9d626d0"
+        },
+        {
+          "path": "assets/Ilustracoes-pattern-negativo/maleta.svg",
+          "id": "873783dfd6fe880cab72711c75821617"
+        },
+        {
+          "path": "assets/Ilustracoes-pattern-negativo/conversa.svg",
+          "id": "0173c4b9b897c9ee8fe9b39db49099f1"
+        },
+        {
+          "path": "assets/Ilustracoes-pattern-negativo/localizacao.svg",
+          "id": "7564145202bdcdd684df43e48aa6ad67"
+        }
+      ]
+    },
+    {
+      "name": "Grafismos",
+      "order": [
+        "faixa-45.svg",
+        "bloco-facetado.svg",
+        "moldura-sombra.svg",
+        "marcador.svg"
+      ],
+      "files": [
+        {
+          "path": "assets/Grafismos/faixa-45.svg",
+          "id": "65eb8235746bb2a6699d79dd495578ec"
+        },
+        {
+          "path": "assets/Grafismos/bloco-facetado.svg",
+          "id": "eee65a99bcf004fceed5c3b0a237b9c4"
+        },
+        {
+          "path": "assets/Grafismos/moldura-sombra.svg",
+          "id": "62c539f526f573c57774445ee6211a1f"
+        },
+        {
+          "path": "assets/Grafismos/marcador.svg",
+          "id": "7d80f81196dd2e8cc65747083f869889"
+        }
+      ]
+    },
+    {
+      "name": "Pattern",
+      "order": [
+        "pattern-spl-marinho.svg",
+        "pattern-spl-marinho.png",
+        "pattern-spl-marinho.pdf",
+        "pattern-spl-branco.svg",
+        "pattern-spl-branco.png",
+        "pattern-spl-branco.pdf",
+        "pattern-spl-tom.svg",
+        "pattern-spl-tom.png",
+        "pattern-spl-tom.pdf",
+        "pattern-spl-claro.svg",
+        "pattern-spl-claro.png",
+        "pattern-spl-claro.pdf",
+        "pattern-spl-faixa-marinho.svg",
+        "pattern-spl-faixa-marinho.png",
+        "pattern-spl-faixa-branco.svg",
+        "pattern-spl-faixa-branco.png",
+        "pattern-spl-dissolucao-marinho.svg",
+        "pattern-spl-dissolucao-marinho.png",
+        "pattern-spl-dissolucao-branco.svg",
+        "pattern-spl-dissolucao-branco.png",
+        "pattern-spl-ampliado-marinho.svg",
+        "pattern-spl-ampliado-marinho.png"
+      ],
+      "files": [
+        {
+          "path": "assets/Pattern/pattern-spl-marinho.svg",
+          "id": "4d0d485de35a8480ed4036a706f4df6e"
+        },
+        {
+          "path": "assets/Pattern/pattern-spl-marinho.png",
+          "id": "8a1bfabe86a04a25df59bbafcf207a3b"
+        },
+        {
+          "path": "assets/Pattern/pattern-spl-branco.svg",
+          "id": "782bab53272708694e6c016d15f0959a"
+        },
+        {
+          "path": "assets/Pattern/pattern-spl-branco.png",
+          "id": "b885e9b6984f466248ad0db58faa0e8e"
+        },
+        {
+          "path": "assets/Pattern/pattern-spl-tom.svg",
+          "id": "425302d04f1fb87a45696cfe1b61b484"
+        },
+        {
+          "path": "assets/Pattern/pattern-spl-tom.png",
+          "id": "42269d7bd4f644641483f9ea18da5ee4"
+        },
+        {
+          "path": "assets/Pattern/pattern-spl-claro.svg",
+          "id": "e3bf78658dcd8a0ed2a48bb8a2d566ba"
+        },
+        {
+          "path": "assets/Pattern/pattern-spl-claro.png",
+          "id": "bf9a2fb20ef93a8db7256014567ba207"
+        },
+        {
+          "path": "assets/Pattern/pattern-spl-faixa-marinho.svg",
+          "id": "b8d0a0b46f021abde2e6f68f4b209bc1"
+        },
+        {
+          "path": "assets/Pattern/pattern-spl-faixa-marinho.png",
+          "id": "aaa3c1bb41f28e81f9922743c46451f3"
+        },
+        {
+          "path": "assets/Pattern/pattern-spl-faixa-branco.svg",
+          "id": "c41c991cc25d8543f8073d2e0e6732cd"
+        },
+        {
+          "path": "assets/Pattern/pattern-spl-faixa-branco.png",
+          "id": "edcda27eeeeaa8539ad34a8f9d2d278b"
+        },
+        {
+          "path": "assets/Pattern/pattern-spl-dissolucao-marinho.svg",
+          "id": "bcc9f524bfbe662a7a18bec2c6f774b6"
+        },
+        {
+          "path": "assets/Pattern/pattern-spl-dissolucao-marinho.png",
+          "id": "71581a24a170de7bf2a4e33442e913a2"
+        },
+        {
+          "path": "assets/Pattern/pattern-spl-dissolucao-branco.svg",
+          "id": "78fb758dd99ae5b4b17f66c12272acb9"
+        },
+        {
+          "path": "assets/Pattern/pattern-spl-dissolucao-branco.png",
+          "id": "97c7e6aaadda203103f0ac09b8b597e8"
+        },
+        {
+          "path": "assets/Pattern/pattern-spl-ampliado-marinho.svg",
+          "id": "4ac2a827ea6048404f959656723492de"
+        },
+        {
+          "path": "assets/Pattern/pattern-spl-ampliado-marinho.png",
+          "id": "f41e8c5d99bd26ca6918bc9455759754"
+        },
+        {
+          "path": "assets/Pattern/pattern-spl-marinho.pdf",
+          "id": "c3564e44290b9f575a35833582399c08"
+        },
+        {
+          "path": "assets/Pattern/pattern-spl-branco.pdf",
+          "id": "3c20dde48c04dabc3dd2850e1a48d09c"
+        },
+        {
+          "path": "assets/Pattern/pattern-spl-tom.pdf",
+          "id": "415325897774c438d307107fd939d42a"
+        },
+        {
+          "path": "assets/Pattern/pattern-spl-claro.pdf",
+          "id": "364b38c29b2233e090dab62c80cc76a8"
+        }
+      ]
+    },
+    {
+      "name": "Pattern-institucional",
+      "order": [
+        "pattern-institucional-marinho.svg",
+        "pattern-institucional-marinho.png",
+        "pattern-institucional-marinho.pdf",
+        "pattern-institucional-branco.svg",
+        "pattern-institucional-branco.png",
+        "pattern-institucional-branco.pdf",
+        "pattern-institucional-tom.svg",
+        "pattern-institucional-tom.png",
+        "pattern-institucional-tom.pdf",
+        "pattern-institucional-claro.svg",
+        "pattern-institucional-claro.png",
+        "pattern-institucional-claro.pdf",
+        "pattern-institucional-faixa-marinho.svg",
+        "pattern-institucional-faixa-marinho.png",
+        "pattern-institucional-faixa-branco.svg",
+        "pattern-institucional-faixa-branco.png",
+        "pattern-institucional-dissolucao-marinho.svg",
+        "pattern-institucional-dissolucao-marinho.png",
+        "pattern-institucional-dissolucao-branco.svg",
+        "pattern-institucional-dissolucao-branco.png",
+        "pattern-institucional-recorte-marinho.svg",
+        "pattern-institucional-recorte-marinho.png",
+        "pattern-institucional-recorte-branco.svg",
+        "pattern-institucional-recorte-branco.png",
+        "pattern-institucional-pecas.svg",
+        "pattern-institucional-pecas.png"
+      ],
+      "files": [
+        {
+          "path": "assets/Pattern-institucional/pattern-institucional-marinho.svg",
+          "id": "f3b5fec2e7d30a5c0d5b48774d8ac962"
+        },
+        {
+          "path": "assets/Pattern-institucional/pattern-institucional-marinho.png",
+          "id": "0880cfb2e23da981cea8fd4fed1286f8"
+        },
+        {
+          "path": "assets/Pattern-institucional/pattern-institucional-branco.svg",
+          "id": "5e7a95893c2c5812f85efd740702a21a"
+        },
+        {
+          "path": "assets/Pattern-institucional/pattern-institucional-branco.png",
+          "id": "5307477589342982e7bc0afc43635aa4"
+        },
+        {
+          "path": "assets/Pattern-institucional/pattern-institucional-tom.svg",
+          "id": "ad9b82815066b5795056a0e8471ba9e4"
+        },
+        {
+          "path": "assets/Pattern-institucional/pattern-institucional-tom.png",
+          "id": "1647dd6dfd1650ff6bff97774c3c630a"
+        },
+        {
+          "path": "assets/Pattern-institucional/pattern-institucional-claro.svg",
+          "id": "e15aedbba27d669aaff3ac7921471ab9"
+        },
+        {
+          "path": "assets/Pattern-institucional/pattern-institucional-claro.png",
+          "id": "80f946cb3c951a6754336bf0423aaeb6"
+        },
+        {
+          "path": "assets/Pattern-institucional/pattern-institucional-faixa-marinho.svg",
+          "id": "4dbf84cdd02ce66264862809ac0cd9d7"
+        },
+        {
+          "path": "assets/Pattern-institucional/pattern-institucional-faixa-marinho.png",
+          "id": "45fe6cfa101a67ecc3263b0e7206dba8"
+        },
+        {
+          "path": "assets/Pattern-institucional/pattern-institucional-faixa-branco.svg",
+          "id": "9af56b3e2424b1f0ad04e036050390fc"
+        },
+        {
+          "path": "assets/Pattern-institucional/pattern-institucional-faixa-branco.png",
+          "id": "c464d3020db4b948d182a83fd3a464a0"
+        },
+        {
+          "path": "assets/Pattern-institucional/pattern-institucional-dissolucao-marinho.svg",
+          "id": "9a36378dbcf42d162fc32f51a0ea8f6f"
+        },
+        {
+          "path": "assets/Pattern-institucional/pattern-institucional-dissolucao-marinho.png",
+          "id": "ec597d9cfc9e4a51a13e066e650cf1fe"
+        },
+        {
+          "path": "assets/Pattern-institucional/pattern-institucional-dissolucao-branco.svg",
+          "id": "0aea3f555e6492365523603ef67a23b8"
+        },
+        {
+          "path": "assets/Pattern-institucional/pattern-institucional-dissolucao-branco.png",
+          "id": "e3f406b7b6aa21186c85ceec33b1f36a"
+        },
+        {
+          "path": "assets/Pattern-institucional/pattern-institucional-recorte-marinho.svg",
+          "id": "50fd6567f57358945163f077bf08ef98"
+        },
+        {
+          "path": "assets/Pattern-institucional/pattern-institucional-recorte-marinho.png",
+          "id": "057d41fcf61d9e7f543f6c34c6de050a"
+        },
+        {
+          "path": "assets/Pattern-institucional/pattern-institucional-recorte-branco.svg",
+          "id": "f30236cfe8cc68d6c35a49a997a8f5b5"
+        },
+        {
+          "path": "assets/Pattern-institucional/pattern-institucional-recorte-branco.png",
+          "id": "5a0f4f19299d612c6ce8ec44f6bc49a2"
+        },
+        {
+          "path": "assets/Pattern-institucional/pattern-institucional-pecas.svg",
+          "id": "ed622481f62d581f93f22ea444650524"
+        },
+        {
+          "path": "assets/Pattern-institucional/pattern-institucional-pecas.png",
+          "id": "80e9ed772e5871ed87560060e169f598"
+        },
+        {
+          "path": "assets/Pattern-institucional/pattern-institucional-marinho.pdf",
+          "id": "c5a74b42980599e3d4c87c471c64450c"
+        },
+        {
+          "path": "assets/Pattern-institucional/pattern-institucional-branco.pdf",
+          "id": "19d690406f1b2b2fa62d57bb394f6e0e"
+        },
+        {
+          "path": "assets/Pattern-institucional/pattern-institucional-tom.pdf",
+          "id": "4dd8c604503809ff2038a20e55420838"
+        },
+        {
+          "path": "assets/Pattern-institucional/pattern-institucional-claro.pdf",
+          "id": "a4d6882d42335b20127993aad6e8437f"
+        }
+      ]
+    },
+    {
+      "name": "Pattern-institucional-modulos",
+      "order": [
+        "pattern-institucional-modulos-2x2-marinho.svg",
+        "pattern-institucional-modulos-2x2-marinho.png",
+        "pattern-institucional-modulos-2x2-marinho.pdf",
+        "pattern-institucional-modulos-2x2-branco.svg",
+        "pattern-institucional-modulos-2x2-branco.png",
+        "pattern-institucional-modulos-2x2-branco.pdf",
+        "pattern-institucional-modulos-4x2-marinho.svg",
+        "pattern-institucional-modulos-4x2-marinho.png",
+        "pattern-institucional-modulos-4x2-marinho.pdf",
+        "pattern-institucional-modulos-4x2-branco.svg",
+        "pattern-institucional-modulos-4x2-branco.png",
+        "pattern-institucional-modulos-4x2-branco.pdf",
+        "pattern-institucional-modulo-1-marinho.svg",
+        "pattern-institucional-modulo-1-marinho.png",
+        "pattern-institucional-modulo-1-marinho.pdf",
+        "pattern-institucional-modulo-1-branco.svg",
+        "pattern-institucional-modulo-1-branco.png",
+        "pattern-institucional-modulo-1-branco.pdf",
+        "pattern-institucional-modulo-2-marinho.svg",
+        "pattern-institucional-modulo-2-marinho.png",
+        "pattern-institucional-modulo-2-marinho.pdf",
+        "pattern-institucional-modulo-2-branco.svg",
+        "pattern-institucional-modulo-2-branco.png",
+        "pattern-institucional-modulo-2-branco.pdf",
+        "pattern-institucional-modulo-3-marinho.svg",
+        "pattern-institucional-modulo-3-marinho.png",
+        "pattern-institucional-modulo-3-marinho.pdf",
+        "pattern-institucional-modulo-3-branco.svg",
+        "pattern-institucional-modulo-3-branco.png",
+        "pattern-institucional-modulo-3-branco.pdf",
+        "pattern-institucional-modulo-4-marinho.svg",
+        "pattern-institucional-modulo-4-marinho.png",
+        "pattern-institucional-modulo-4-marinho.pdf",
+        "pattern-institucional-modulo-4-branco.svg",
+        "pattern-institucional-modulo-4-branco.png",
+        "pattern-institucional-modulo-4-branco.pdf"
+      ],
+      "files": [
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulos-2x2-marinho.svg",
+          "id": "e25d4414c64846d0142957098fdbcb1f"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulos-2x2-marinho.png",
+          "id": "b9cedeacb8b820e50308cd284c230a5f"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulos-2x2-branco.svg",
+          "id": "300c8d8085bbe04c7250d8e87a0f1958"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulos-2x2-branco.png",
+          "id": "b63732f772f630988eb65bdf738f4f0e"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulos-4x2-marinho.svg",
+          "id": "0a2399124960bd527707d53dc0ffb522"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulos-4x2-marinho.png",
+          "id": "8341935ad9bc9caa618609491481218a"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulos-4x2-branco.svg",
+          "id": "df9074754f2286c614cdddc270ef1996"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulos-4x2-branco.png",
+          "id": "b37826b468cf215d6bb7f07f6da89bde"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulo-1-marinho.svg",
+          "id": "5fe9ed7a8b97709fbfcc8300397e0ea1"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulo-1-marinho.png",
+          "id": "0f1d631efab26602530942e50d14855d"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulo-1-branco.svg",
+          "id": "3f116c76befd56f9063cb4dd535031d2"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulo-1-branco.png",
+          "id": "656f0a35d079ec5d447257ece65e679a"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulo-2-marinho.svg",
+          "id": "62883d8600aaaa4eb69dd845085ed8b2"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulo-2-marinho.png",
+          "id": "e3d0156bcf7c005ac5db48f67ef9097f"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulo-2-branco.svg",
+          "id": "399a234e595f7006c79a1fc39de540be"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulo-2-branco.png",
+          "id": "d49a35f45cad71bfdabcbe086d20b84d"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulo-3-marinho.svg",
+          "id": "f0c6d50177827a68622a8fd74b7d9ae0"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulo-3-marinho.png",
+          "id": "64678b22d0a79e05e5cd875ad9f80139"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulo-3-branco.svg",
+          "id": "f8e70b677fc3386aaeaaf1c18abbb539"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulo-3-branco.png",
+          "id": "7c9eafedddee1ff71d67da3b4300b45d"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulo-4-marinho.svg",
+          "id": "41964f1d82374330cd64c6e74311892f"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulo-4-marinho.png",
+          "id": "28fcce98729483ec63cc33f95db9b07d"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulo-4-branco.svg",
+          "id": "6b207a1c3fa104a30697bcf7587336dd"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulo-4-branco.png",
+          "id": "23db76ffd11d9464d5f8714c4021d710"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulos-2x2-marinho.pdf",
+          "id": "52299c9b8971e6e996b7bda2fd7ac62f"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulos-2x2-branco.pdf",
+          "id": "1e42b9c2d0d30469e863a0e6659227c1"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulos-4x2-marinho.pdf",
+          "id": "9e3d3af41e5930bee54f24718bb93fc5"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulos-4x2-branco.pdf",
+          "id": "6ae71441acd559f20b2533d46ec9169f"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulo-1-marinho.pdf",
+          "id": "111f7a7263aec7357db10e0dc3529d2a"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulo-1-branco.pdf",
+          "id": "f087215900231702d95bb3e3c5e7b7be"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulo-2-marinho.pdf",
+          "id": "38abe6e7041cbfca99ea15a5a4f7ca70"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulo-2-branco.pdf",
+          "id": "07c1745f3abef4edcfe553a5fde67720"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulo-3-marinho.pdf",
+          "id": "8a8d860ca0aa0aaf9f6c803f22c2a4ae"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulo-3-branco.pdf",
+          "id": "b2bf0965fecf500a62fd6fd0e3db3d64"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulo-4-marinho.pdf",
+          "id": "74e3c4203eca91fa3322b2f5b8178e1a"
+        },
+        {
+          "path": "assets/Pattern-institucional-modulos/pattern-institucional-modulo-4-branco.pdf",
+          "id": "82edcd32818110acb0c39dac4c6dcbb0"
+        }
+      ]
+    },
+    {
+      "name": "Pattern-institucional-simbolo",
+      "order": [
+        "pattern-institucional-simbolo-2x2-marinho.svg",
+        "pattern-institucional-simbolo-2x2-marinho.png",
+        "pattern-institucional-simbolo-2x2-marinho.pdf",
+        "pattern-institucional-simbolo-2x2-branco.svg",
+        "pattern-institucional-simbolo-2x2-branco.png",
+        "pattern-institucional-simbolo-2x2-branco.pdf",
+        "pattern-institucional-simbolo-4x2-marinho.svg",
+        "pattern-institucional-simbolo-4x2-marinho.png",
+        "pattern-institucional-simbolo-4x2-marinho.pdf",
+        "pattern-institucional-simbolo-4x2-branco.svg",
+        "pattern-institucional-simbolo-4x2-branco.png",
+        "pattern-institucional-simbolo-4x2-branco.pdf",
+        "pattern-institucional-simbolo-modulo-1-marinho.svg",
+        "pattern-institucional-simbolo-modulo-1-marinho.png",
+        "pattern-institucional-simbolo-modulo-1-marinho.pdf",
+        "pattern-institucional-simbolo-modulo-1-branco.svg",
+        "pattern-institucional-simbolo-modulo-1-branco.png",
+        "pattern-institucional-simbolo-modulo-1-branco.pdf",
+        "pattern-institucional-simbolo-modulo-2-marinho.svg",
+        "pattern-institucional-simbolo-modulo-2-marinho.png",
+        "pattern-institucional-simbolo-modulo-2-marinho.pdf",
+        "pattern-institucional-simbolo-modulo-2-branco.svg",
+        "pattern-institucional-simbolo-modulo-2-branco.png",
+        "pattern-institucional-simbolo-modulo-2-branco.pdf",
+        "pattern-institucional-simbolo-modulo-3-marinho.svg",
+        "pattern-institucional-simbolo-modulo-3-marinho.png",
+        "pattern-institucional-simbolo-modulo-3-marinho.pdf",
+        "pattern-institucional-simbolo-modulo-3-branco.svg",
+        "pattern-institucional-simbolo-modulo-3-branco.png",
+        "pattern-institucional-simbolo-modulo-3-branco.pdf",
+        "pattern-institucional-simbolo-modulo-4-marinho.svg",
+        "pattern-institucional-simbolo-modulo-4-marinho.png",
+        "pattern-institucional-simbolo-modulo-4-marinho.pdf",
+        "pattern-institucional-simbolo-modulo-4-branco.svg",
+        "pattern-institucional-simbolo-modulo-4-branco.png",
+        "pattern-institucional-simbolo-modulo-4-branco.pdf"
+      ],
+      "files": [
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-2x2-marinho.svg",
+          "id": "574f1c6960c61f5cfac845d5faf8398c"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-2x2-marinho.png",
+          "id": "178b3e7b8a172c4d32a508dd52a44615"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-2x2-branco.svg",
+          "id": "e049cf4b323635caed6df3c0f2f78c5d"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-2x2-branco.png",
+          "id": "02c2d14d622cd67aae919b6e23a5ec40"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-4x2-marinho.svg",
+          "id": "a6a4346caf5394fae0b5c97badd3bda8"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-4x2-marinho.png",
+          "id": "37649232758090f40e8f3bf9455196ed"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-4x2-branco.svg",
+          "id": "cec1ef70dc8873063a2f5ebd3d6a5f32"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-4x2-branco.png",
+          "id": "0710c8f1a94d7b590b68309e9278eea6"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-1-marinho.svg",
+          "id": "c2424c42286b927980338c81610df63d"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-1-marinho.png",
+          "id": "63eddd89df994b8a4871e327bc6a5158"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-1-branco.svg",
+          "id": "b33a72fa04f186bf58d0006397652936"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-1-branco.png",
+          "id": "676a86abbc8da69b2ca5c1e765a6b692"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-2-marinho.svg",
+          "id": "5a634856d71cedb592f20d122310a91f"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-2-marinho.png",
+          "id": "597caa327798eb16eb0aa7c3046483b5"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-2-branco.svg",
+          "id": "3b1da847ff0ed0b9032037dfc409f358"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-2-branco.png",
+          "id": "4b4202f534da0e182bc567a95b8b622c"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-3-marinho.svg",
+          "id": "295b8919fc1e992518facad10bafbd76"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-3-marinho.png",
+          "id": "d56944f946e0e57964a6494cc3fa39ff"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-3-branco.svg",
+          "id": "9649a149eb6b41300cc7288b6d854843"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-3-branco.png",
+          "id": "0f56b6ca23c1f69a3cc9c9dcf51c8d81"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-4-marinho.svg",
+          "id": "bcba855307e49c4edc9b8bb074493945"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-4-marinho.png",
+          "id": "02d4ea7bec0fa05eda5b5c78dc2abe77"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-4-branco.svg",
+          "id": "70c2f97a86fbd1d1791ca297537cb112"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-4-branco.png",
+          "id": "1b93e2dd9a279a7b7b5819cf4b77ea1c"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-2x2-marinho.pdf",
+          "id": "1625c026a1e834b648998d3b9b116ad9"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-2x2-branco.pdf",
+          "id": "c22a5f1e58de44c5cc5d877f9a2d5633"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-4x2-marinho.pdf",
+          "id": "8915b0fbb16ab3cba2c7323805137bb2"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-4x2-branco.pdf",
+          "id": "453f50b414449b4133abda6b2cd54845"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-1-marinho.pdf",
+          "id": "c7e2e0295e4b5fb2eef535fb8ec16109"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-1-branco.pdf",
+          "id": "420cd6229f79f693219cec14eb8b7341"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-2-marinho.pdf",
+          "id": "dfe0f7937471f0a162c7ebc879a07861"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-2-branco.pdf",
+          "id": "874d7d58a0508e915c2be47f40b1a96c"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-3-marinho.pdf",
+          "id": "d334d176d6624e524598a19154256378"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-3-branco.pdf",
+          "id": "6b97d4fa30fdb23575b4d699175d0b00"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-4-marinho.pdf",
+          "id": "888918d8a338b31fa4db36a2634f48bc"
+        },
+        {
+          "path": "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-4-branco.pdf",
+          "id": "7f0004384023f49900986af5297bccff"
+        }
+      ]
+    },
+    {
+      "name": "Pattern-institucional-ilustrado",
+      "order": [
+        "pattern-institucional-ilustrado-montagem-marinho.svg",
+        "pattern-institucional-ilustrado-montagem-marinho.png",
+        "pattern-institucional-ilustrado-montagem-marinho.pdf",
+        "pattern-institucional-ilustrado-montagem-branco.svg",
+        "pattern-institucional-ilustrado-montagem-branco.png",
+        "pattern-institucional-ilustrado-montagem-branco.pdf",
+        "pattern-institucional-ilustrado-intercalado-marinho.svg",
+        "pattern-institucional-ilustrado-intercalado-marinho.png",
+        "pattern-institucional-ilustrado-intercalado-marinho.pdf",
+        "pattern-institucional-ilustrado-intercalado-branco.svg",
+        "pattern-institucional-ilustrado-intercalado-branco.png",
+        "pattern-institucional-ilustrado-intercalado-branco.pdf",
+        "pattern-institucional-ilustrado-a-marinho.svg",
+        "pattern-institucional-ilustrado-a-marinho.png",
+        "pattern-institucional-ilustrado-a-marinho.pdf",
+        "pattern-institucional-ilustrado-a-branco.svg",
+        "pattern-institucional-ilustrado-a-branco.png",
+        "pattern-institucional-ilustrado-a-branco.pdf",
+        "pattern-institucional-ilustrado-b-marinho.svg",
+        "pattern-institucional-ilustrado-b-marinho.png",
+        "pattern-institucional-ilustrado-b-marinho.pdf",
+        "pattern-institucional-ilustrado-b-branco.svg",
+        "pattern-institucional-ilustrado-b-branco.png",
+        "pattern-institucional-ilustrado-b-branco.pdf",
+        "pattern-institucional-ilustrado-c-marinho.svg",
+        "pattern-institucional-ilustrado-c-marinho.png",
+        "pattern-institucional-ilustrado-c-marinho.pdf",
+        "pattern-institucional-ilustrado-c-branco.svg",
+        "pattern-institucional-ilustrado-c-branco.png",
+        "pattern-institucional-ilustrado-c-branco.pdf",
+        "pattern-institucional-ilustrado-d-marinho.svg",
+        "pattern-institucional-ilustrado-d-marinho.png",
+        "pattern-institucional-ilustrado-d-marinho.pdf",
+        "pattern-institucional-ilustrado-d-branco.svg",
+        "pattern-institucional-ilustrado-d-branco.png",
+        "pattern-institucional-ilustrado-d-branco.pdf"
+      ],
+      "files": [
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-montagem-marinho.svg",
+          "id": "c6046f7ea0fbe0da7db551d79da738bc"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-montagem-marinho.png",
+          "id": "58e73674327c64f6c952f98280451c20"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-montagem-branco.svg",
+          "id": "3ee07e5044eac6d4314d795230c59732"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-montagem-branco.png",
+          "id": "416e7a9fd5500e478e98d2bcecd749f2"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-intercalado-marinho.svg",
+          "id": "7f5e17c3cd816d1da346681bec05b718"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-intercalado-marinho.png",
+          "id": "7574da585107fbfd084bc34aa8544e46"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-intercalado-branco.svg",
+          "id": "20db4a504576fa08b8f90032c78f6905"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-intercalado-branco.png",
+          "id": "3e7d67a1bbdff1690eb2e3be351a0b7f"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-a-marinho.svg",
+          "id": "ce746f287cb24b8d983f65674ec5772c"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-a-marinho.png",
+          "id": "f90a1e6497771ed16872cf1ee66b42a0"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-a-branco.svg",
+          "id": "b240f4bb5abea459df1668ead0a77ae1"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-a-branco.png",
+          "id": "1a0afa9a78fded908f2eb5e921145118"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-b-marinho.svg",
+          "id": "825180a900e81829a39cf63f0ab759e5"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-b-marinho.png",
+          "id": "de0776c095cfeffb920f73b989bf2f21"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-b-branco.svg",
+          "id": "8494f57d734fe26449d6044b0b054bbb"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-b-branco.png",
+          "id": "999adae88ee4f694aa7b6fb392985e96"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-c-marinho.svg",
+          "id": "ec0f1a45808c5c76aaae7b819f6264fe"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-c-marinho.png",
+          "id": "0291fb20c0f207c2a2bc4011fb50eed7"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-c-branco.svg",
+          "id": "12efe472729c8040bf1c4232e697e4ef"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-c-branco.png",
+          "id": "af3e62d3afbd9d2a6a2b22f99fa95319"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-d-marinho.svg",
+          "id": "fa590322375079960315957a578a254a"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-d-marinho.png",
+          "id": "600cb48f13f4e4458464b9a98d2e6fd8"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-d-branco.svg",
+          "id": "2ff3240531ba5c486dcd593baeb826b0"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-d-branco.png",
+          "id": "16ba3afb84c2c39e0a0ff9c12bc69df1"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-montagem-marinho.pdf",
+          "id": "750472165d7653d2a93d831aad70d193"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-montagem-branco.pdf",
+          "id": "3d6e5e4f1f110fc0b2207547121e1a9a"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-intercalado-marinho.pdf",
+          "id": "9dd5ad31f611285c9a6b0c623840c2d3"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-intercalado-branco.pdf",
+          "id": "4ea402cc48659f5d54c9f74b48a8da8f"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-a-marinho.pdf",
+          "id": "2759e6cccbd33c946edd806f0a62d4fb"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-a-branco.pdf",
+          "id": "1e0d64d2e351b845623074db6598c7b2"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-b-marinho.pdf",
+          "id": "12551dd6658612cba0acd6c9f4282a25"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-b-branco.pdf",
+          "id": "1947cec2688cc15a1513b122f63c6a95"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-c-marinho.pdf",
+          "id": "f5531992350d7030eaddb53cf24787a0"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-c-branco.pdf",
+          "id": "c72beb16783966684308d0f7aee5ba0f"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-d-marinho.pdf",
+          "id": "70deb48bdee8e22d59d8a64c2655fc72"
+        },
+        {
+          "path": "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-d-branco.pdf",
+          "id": "b37ca6956f89f2b2f490e05d2a283f24"
+        }
+      ]
+    },
+    {
+      "name": "Pattern-comercial",
+      "order": [
+        "pattern-comercial-original-modulo.svg",
+        "pattern-comercial-original-modulo.pdf",
+        "pattern-comercial-marinho-modulo.svg",
+        "pattern-comercial-marinho-modulo.pdf",
+        "pattern-comercial-tom-modulo.svg",
+        "pattern-comercial-tom-modulo.pdf",
+        "pattern-comercial-claro-modulo.svg",
+        "pattern-comercial-claro-modulo.pdf"
+      ],
+      "files": [
+        {
+          "path": "assets/Pattern-comercial/pattern-comercial-original-modulo.svg",
+          "id": "71f3388d11324f75373863e416d8922c"
+        },
+        {
+          "path": "assets/Pattern-comercial/pattern-comercial-marinho-modulo.svg",
+          "id": "8a8a678d2922486492711f30190ad99c"
+        },
+        {
+          "path": "assets/Pattern-comercial/pattern-comercial-tom-modulo.svg",
+          "id": "4393af50b030990c7e4e0a1a98d55383"
+        },
+        {
+          "path": "assets/Pattern-comercial/pattern-comercial-claro-modulo.svg",
+          "id": "cd2495875db3417ff291a06e3524e7c6"
+        },
+        {
+          "path": "assets/Pattern-comercial/pattern-comercial-original-modulo.pdf",
+          "id": "9451c15c5a656afddde32f93fd899cdb"
+        },
+        {
+          "path": "assets/Pattern-comercial/pattern-comercial-marinho-modulo.pdf",
+          "id": "19a10a2f727149d2df986404ccb1e2cf"
+        },
+        {
+          "path": "assets/Pattern-comercial/pattern-comercial-tom-modulo.pdf",
+          "id": "4ccce354c649b4dc65b40d4490a2c4fb"
+        },
+        {
+          "path": "assets/Pattern-comercial/pattern-comercial-claro-modulo.pdf",
+          "id": "60692deb40f8f970425a828c5162bccd"
+        }
+      ]
+    }
+  ],
+  "storage": {
+    "files": {
+      "assets/Grafismos/bloco-facetado.svg": {
+        "store": "blob",
+        "id": "eee65a99bcf004fceed5c3b0a237b9c4",
+        "bytes": 303,
+        "type": "image/svg+xml"
+      },
+      "assets/Grafismos/faixa-45.svg": {
+        "store": "blob",
+        "id": "65eb8235746bb2a6699d79dd495578ec",
+        "bytes": 808,
+        "type": "image/svg+xml"
+      },
+      "assets/Grafismos/marcador.svg": {
+        "store": "blob",
+        "id": "7d80f81196dd2e8cc65747083f869889",
+        "bytes": 256,
+        "type": "image/svg+xml"
+      },
+      "assets/Grafismos/moldura-sombra.svg": {
+        "store": "blob",
+        "id": "62c539f526f573c57774445ee6211a1f",
+        "bytes": 231,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais-negativo/agenda.svg": {
+        "store": "blob",
+        "id": "826b80d7c1cf69ac20e18724b0c2a951",
+        "bytes": 838,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais-negativo/carrinho.svg": {
+        "store": "blob",
+        "id": "5b51cd5e89c1ad963d4c1a7939098a3a",
+        "bytes": 548,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais-negativo/carteira.svg": {
+        "store": "blob",
+        "id": "65e7528d59ddb0d9dab96178ea10e8d8",
+        "bytes": 587,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais-negativo/cliente.svg": {
+        "store": "blob",
+        "id": "83b5b1b9b06d655af3b0c9264c3fa636",
+        "bytes": 535,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais-negativo/comissao.svg": {
+        "store": "blob",
+        "id": "4e2156073a6441105fb4fd411f9f3cb5",
+        "bytes": 658,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais-negativo/contato.svg": {
+        "store": "blob",
+        "id": "dae77f80335d69af9afe5d826faf0851",
+        "bytes": 621,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais-negativo/contrato.svg": {
+        "store": "blob",
+        "id": "68bad064adea26a5862d0f62f6368954",
+        "bytes": 493,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais-negativo/conversa.svg": {
+        "store": "blob",
+        "id": "e5eb6a029a375d6d0f8231c7b14ace99",
+        "bytes": 768,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais-negativo/crescimento.svg": {
+        "store": "blob",
+        "id": "ea789ebd5b79000951c0f17ee0a6ed86",
+        "bytes": 629,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais-negativo/email.svg": {
+        "store": "blob",
+        "id": "28bc5622af449197f064da841e950928",
+        "bytes": 539,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais-negativo/equipe.svg": {
+        "store": "blob",
+        "id": "9df61d2a3196b4a15bcc01dc9fc45ba3",
+        "bytes": 922,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais-negativo/financeiro.svg": {
+        "store": "blob",
+        "id": "cec526ecb589bcecc53260840c016491",
+        "bytes": 606,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais-negativo/foguete.svg": {
+        "store": "blob",
+        "id": "9e3c4462d2df14c38a8d3153c13bbc9f",
+        "bytes": 720,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais-negativo/grafico.svg": {
+        "store": "blob",
+        "id": "25b3caf4879b590dfdeaa0cd3ace1247",
+        "bytes": 370,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais-negativo/localizacao.svg": {
+        "store": "blob",
+        "id": "dbed3727c89b7a81e104cacc60e24b3e",
+        "bytes": 433,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais-negativo/loja.svg": {
+        "store": "blob",
+        "id": "8490213416a0c0a9a82a1d07a292b8f0",
+        "bytes": 524,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais-negativo/meta.svg": {
+        "store": "blob",
+        "id": "be4bb9d25c199dd0addee96d36c7fe45",
+        "bytes": 756,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais-negativo/pagamento.svg": {
+        "store": "blob",
+        "id": "ddc1fad3131c4919c833c1d648f88f08",
+        "bytes": 591,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais-negativo/rota.svg": {
+        "store": "blob",
+        "id": "bee8e89acc58018c18debcfe97e2b8ce",
+        "bytes": 621,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais-negativo/tempo.svg": {
+        "store": "blob",
+        "id": "1ecd6379cec56a318dacdbbd0376fab8",
+        "bytes": 856,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais-negativo/trofeu.svg": {
+        "store": "blob",
+        "id": "4b224c64a2ad4c2c62f9d02a6394bd59",
+        "bytes": 762,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais/agenda.svg": {
+        "store": "blob",
+        "id": "8ba67ef32c12b9767f8d0cb3f985d772",
+        "bytes": 838,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais/carrinho.svg": {
+        "store": "blob",
+        "id": "1e122eb51a0456e589d5be934d3d3039",
+        "bytes": 548,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais/carteira.svg": {
+        "store": "blob",
+        "id": "747bf538ca584bee5988d0d795677c9e",
+        "bytes": 587,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais/cliente.svg": {
+        "store": "blob",
+        "id": "d513283e34969558d3ee1d3baa114e72",
+        "bytes": 535,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais/comissao.svg": {
+        "store": "blob",
+        "id": "66bc04464e56a12bd1305900fa533bec",
+        "bytes": 658,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais/contato.svg": {
+        "store": "blob",
+        "id": "8f395dcb24dfbc14e573b83abcffa433",
+        "bytes": 621,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais/contrato.svg": {
+        "store": "blob",
+        "id": "a5c043f007190d65e72b8bf7ab6638e0",
+        "bytes": 493,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais/conversa.svg": {
+        "store": "blob",
+        "id": "a3592b741fc92fa15e85d590bae5326e",
+        "bytes": 768,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais/crescimento.svg": {
+        "store": "blob",
+        "id": "79a444637cbe027dcf07b35d83735198",
+        "bytes": 629,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais/email.svg": {
+        "store": "blob",
+        "id": "fc5d219ed6e1e128fd1e5ea0535242ab",
+        "bytes": 539,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais/equipe.svg": {
+        "store": "blob",
+        "id": "24182af08d5878752acf594602036aaf",
+        "bytes": 922,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais/financeiro.svg": {
+        "store": "blob",
+        "id": "2081ee6f020b2720a4044ab75c7391fc",
+        "bytes": 606,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais/foguete.svg": {
+        "store": "blob",
+        "id": "0d3e4ab0b8b3779741c0b079a214b4cc",
+        "bytes": 720,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais/grafico.svg": {
+        "store": "blob",
+        "id": "aab165c5978ce853569ac32fbd6a6da0",
+        "bytes": 370,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais/localizacao.svg": {
+        "store": "blob",
+        "id": "1f5e7851264f023f01daf8cdb96a06ca",
+        "bytes": 433,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais/loja.svg": {
+        "store": "blob",
+        "id": "7cc35441d6c2b9c66411821fb4138c66",
+        "bytes": 524,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais/meta.svg": {
+        "store": "blob",
+        "id": "6993ba57c5adebc25c2a5594dd67cd10",
+        "bytes": 756,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais/pagamento.svg": {
+        "store": "blob",
+        "id": "9b7e391c39ff0d4269b2d8a975ae4db7",
+        "bytes": 591,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais/rota.svg": {
+        "store": "blob",
+        "id": "12e208c013017a716272b83c86a549f2",
+        "bytes": 621,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais/tempo.svg": {
+        "store": "blob",
+        "id": "6808951e6c67edf1070f321a50cb6e2b",
+        "bytes": 856,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-comerciais/trofeu.svg": {
+        "store": "blob",
+        "id": "0cc8a9e68c9dbb0d057958454bf3daca",
+        "bytes": 762,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-negativo/alavanca.svg": {
+        "store": "blob",
+        "id": "456bcd235ad6451e78f363493f355da0",
+        "bytes": 706,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-negativo/braco.svg": {
+        "store": "blob",
+        "id": "7eff7840a1568ff60051ac6d512e4a6c",
+        "bytes": 996,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-negativo/chave.svg": {
+        "store": "blob",
+        "id": "56516d5cbe862b86da34bf9a72f54f0d",
+        "bytes": 500,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-negativo/cronometro.svg": {
+        "store": "blob",
+        "id": "fe664698f26846476f8a7415657126d6",
+        "bytes": 708,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-negativo/energia.svg": {
+        "store": "blob",
+        "id": "97df6fea5e891f2ea1faf500cd7daff2",
+        "bytes": 1441,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-negativo/engrenagem.svg": {
+        "store": "blob",
+        "id": "a0ddc18b41a6a8eb906e738c28c24ce2",
+        "bytes": 1116,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-negativo/engrenagens.svg": {
+        "store": "blob",
+        "id": "468b396075ce45a86e62124ba864fb47",
+        "bytes": 1573,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-negativo/esteira.svg": {
+        "store": "blob",
+        "id": "0a88a3e87324ab1f871145a178f5f46b",
+        "bytes": 867,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-negativo/funil.svg": {
+        "store": "blob",
+        "id": "1a0f646b2f5de854e9dac93b691f7698",
+        "bytes": 713,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-negativo/ima.svg": {
+        "store": "blob",
+        "id": "410599aa74efc9d8cc20009c6b5ab37f",
+        "bytes": 879,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-negativo/manometro.svg": {
+        "store": "blob",
+        "id": "ba4977b6f4d79afff7ba7b4b3e35b588",
+        "bytes": 785,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-negativo/moeda.svg": {
+        "store": "blob",
+        "id": "d8173753a198308bb3be955961685a35",
+        "bytes": 1045,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-negativo/painel.svg": {
+        "store": "blob",
+        "id": "0798e4dde444fd30f418391c581353c2",
+        "bytes": 967,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-negativo/partida.svg": {
+        "store": "blob",
+        "id": "11b135d1473f7f0900680c80ddda398a",
+        "bytes": 632,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-negativo/pistao.svg": {
+        "store": "blob",
+        "id": "a7f84ed06c715087ceb5ceabfa26d02b",
+        "bytes": 761,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-negativo/porca.svg": {
+        "store": "blob",
+        "id": "561e4edd3f27f2a070e5ad99b62ce02b",
+        "bytes": 806,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-negativo/termometro.svg": {
+        "store": "blob",
+        "id": "2bb9bf91e02ddc53a402653c43786d5b",
+        "bytes": 519,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-negativo/valvula.svg": {
+        "store": "blob",
+        "id": "ea563ba37b1af4c09b943d1118776392",
+        "bytes": 652,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/agenda.svg": {
+        "store": "blob",
+        "id": "570b01c482cb925e972947617e1c733e",
+        "bytes": 4075,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/alavanca.svg": {
+        "store": "blob",
+        "id": "e9fd7a131916cb5d54747ccfa67aa87d",
+        "bytes": 2209,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/braco.svg": {
+        "store": "blob",
+        "id": "2fc43ffd5ac49ea941c918140f4ce7ab",
+        "bytes": 2861,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/carrinho.svg": {
+        "store": "blob",
+        "id": "b01bebfda1ff515250edea4dac8e0bb9",
+        "bytes": 3530,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/carteira.svg": {
+        "store": "blob",
+        "id": "37ebc48e9f5e1400e141f66b583a3bf0",
+        "bytes": 1823,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/chave.svg": {
+        "store": "blob",
+        "id": "07edbdeb17f576fb882a1a5755871afa",
+        "bytes": 2498,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/cliente.svg": {
+        "store": "blob",
+        "id": "ef728762d640fee87a9ff14f8c59eb7b",
+        "bytes": 3618,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/comissao.svg": {
+        "store": "blob",
+        "id": "85d0724c5fc7425c8ce8d5ac0456db1a",
+        "bytes": 4399,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/contato.svg": {
+        "store": "blob",
+        "id": "20a86069fd35991eda451c76c9a76166",
+        "bytes": 2517,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/contrato.svg": {
+        "store": "blob",
+        "id": "c634aa36b0e7813253a702a6cafaa9f7",
+        "bytes": 2659,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/conversa.svg": {
+        "store": "blob",
+        "id": "8478d811367fb9d25107c35da1b0da91",
+        "bytes": 2951,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/crescimento.svg": {
+        "store": "blob",
+        "id": "5a8fd665713f24c1f66374b38ff7291f",
+        "bytes": 1816,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/cronometro.svg": {
+        "store": "blob",
+        "id": "fb6488de0c1337595f2c69c1858b851f",
+        "bytes": 3782,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/email.svg": {
+        "store": "blob",
+        "id": "e97571220876c769ebd5734b450972f9",
+        "bytes": 1942,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/energia.svg": {
+        "store": "blob",
+        "id": "699a9090212dec68a3097af47eda842e",
+        "bytes": 2816,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/engrenagem.svg": {
+        "store": "blob",
+        "id": "1a914ff8151463be995c45419b20b08a",
+        "bytes": 4487,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/engrenagens.svg": {
+        "store": "blob",
+        "id": "038817ed130759a3b61fd1857dfd5c9e",
+        "bytes": 5547,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/equipe.svg": {
+        "store": "blob",
+        "id": "fae7f3d21de920f852b05395a7de2fd6",
+        "bytes": 4354,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/esteira.svg": {
+        "store": "blob",
+        "id": "a3b84d69147c5692fd5358cec9331fa8",
+        "bytes": 2987,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/financeiro.svg": {
+        "store": "blob",
+        "id": "db6c830d1aff645776d529d6caa381ac",
+        "bytes": 3004,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/foguete.svg": {
+        "store": "blob",
+        "id": "c28e6b404d574fb21ab65fd8111bdb8d",
+        "bytes": 2528,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/funil.svg": {
+        "store": "blob",
+        "id": "c88632d6a82851fed112eadf3d33416e",
+        "bytes": 1648,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/grafico.svg": {
+        "store": "blob",
+        "id": "500f3f771d1f5c59a47bd46a5993c14f",
+        "bytes": 1946,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/ima.svg": {
+        "store": "blob",
+        "id": "8a9cd88fce02a58728592bb1563e7991",
+        "bytes": 2597,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/localizacao.svg": {
+        "store": "blob",
+        "id": "026cee536217f4d49f96b514988d05c4",
+        "bytes": 3074,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/loja.svg": {
+        "store": "blob",
+        "id": "92473440bd638f6cfb544d557bab3b52",
+        "bytes": 2507,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/manometro.svg": {
+        "store": "blob",
+        "id": "1f660e805852c74762a1b9e885845f90",
+        "bytes": 4524,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/meta.svg": {
+        "store": "blob",
+        "id": "daa6b432518bcf4195c2d5cf5c6ba832",
+        "bytes": 5377,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/moeda.svg": {
+        "store": "blob",
+        "id": "a21ed69180997b347f301ddb9dd10e9f",
+        "bytes": 4073,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/pagamento.svg": {
+        "store": "blob",
+        "id": "ab456cf148764f4b01cee5798c5539b6",
+        "bytes": 2753,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/painel.svg": {
+        "store": "blob",
+        "id": "9cef1c1e7e958868efd266acd5fd1972",
+        "bytes": 5666,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/partida.svg": {
+        "store": "blob",
+        "id": "f0471bff5b51efc64a078aa83b606804",
+        "bytes": 5248,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/pistao.svg": {
+        "store": "blob",
+        "id": "b44a53f2ef59920bb8a5eed8a1df80f3",
+        "bytes": 2565,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/porca.svg": {
+        "store": "blob",
+        "id": "45e47ef961b464cdf6c12a9cf326a7b5",
+        "bytes": 1604,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/rota.svg": {
+        "store": "blob",
+        "id": "194e7e89e099dc326f050720962d6e39",
+        "bytes": 2824,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/tempo.svg": {
+        "store": "blob",
+        "id": "633064d0b05872b7f93c83c13b1fe39b",
+        "bytes": 3073,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/termometro.svg": {
+        "store": "blob",
+        "id": "b245e70c02de7fac7ee27df157b9da65",
+        "bytes": 4431,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/trofeu.svg": {
+        "store": "blob",
+        "id": "6f37ba9cc936663a7a64f9a46a849df9",
+        "bytes": 4367,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos-negativo/valvula.svg": {
+        "store": "blob",
+        "id": "382fc676e0aa3846e05193d8b168ab48",
+        "bytes": 2100,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/agenda.svg": {
+        "store": "blob",
+        "id": "e6cddb8b0172530a59e055fdb0d34825",
+        "bytes": 4075,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/alavanca.svg": {
+        "store": "blob",
+        "id": "0982d4a8805b84a995897664c4a48368",
+        "bytes": 2209,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/braco.svg": {
+        "store": "blob",
+        "id": "135491840cf35f89ca9fa250baba726d",
+        "bytes": 2861,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/carrinho.svg": {
+        "store": "blob",
+        "id": "c98f9f257d22eafa494cbe5986ad8346",
+        "bytes": 3530,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/carteira.svg": {
+        "store": "blob",
+        "id": "bf0ad082c25202f8dc0b308105248f56",
+        "bytes": 1823,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/chave.svg": {
+        "store": "blob",
+        "id": "d28c0066db34e0348b1e81d95bb49cec",
+        "bytes": 2498,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/cliente.svg": {
+        "store": "blob",
+        "id": "5b4a24d456ac46328d0544c65400fcd0",
+        "bytes": 3618,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/comissao.svg": {
+        "store": "blob",
+        "id": "5f1874713c90c8f84564c44575887e44",
+        "bytes": 4399,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/contato.svg": {
+        "store": "blob",
+        "id": "af96dfb9d1d61b5e1ea8f02018772dc7",
+        "bytes": 2517,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/contrato.svg": {
+        "store": "blob",
+        "id": "3c2436c83ac53f09489628fd9745133a",
+        "bytes": 2659,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/conversa.svg": {
+        "store": "blob",
+        "id": "0860fb95e7e6266f0ccf12b24e6bc240",
+        "bytes": 2951,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/crescimento.svg": {
+        "store": "blob",
+        "id": "0761b185cd95f3f441bbd8823a158754",
+        "bytes": 1816,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/cronometro.svg": {
+        "store": "blob",
+        "id": "f65e1220513afcf9bd72935ec91a8e04",
+        "bytes": 3782,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/email.svg": {
+        "store": "blob",
+        "id": "0cca3f3db02c04985eb647f839be9fb6",
+        "bytes": 1942,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/energia.svg": {
+        "store": "blob",
+        "id": "2a2709d20e90261d8a04df4ed01ee896",
+        "bytes": 2816,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/engrenagem.svg": {
+        "store": "blob",
+        "id": "d958d51bf910c50d448e88cda9fadc65",
+        "bytes": 4487,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/engrenagens.svg": {
+        "store": "blob",
+        "id": "3476bfdf7f9378e5af9ccd1388883e71",
+        "bytes": 5547,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/equipe.svg": {
+        "store": "blob",
+        "id": "fcbe6647f717f17a1bce5fee83f28afe",
+        "bytes": 4354,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/esteira.svg": {
+        "store": "blob",
+        "id": "e2f262024879ae05a2335d0a4615e056",
+        "bytes": 2987,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/financeiro.svg": {
+        "store": "blob",
+        "id": "9fd69362de292a512566af586fb056f4",
+        "bytes": 3004,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/foguete.svg": {
+        "store": "blob",
+        "id": "0c80de544c8712563f881da488803d4b",
+        "bytes": 2528,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/funil.svg": {
+        "store": "blob",
+        "id": "04738a92004cc9ed97a693d74c878e0e",
+        "bytes": 1648,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/grafico.svg": {
+        "store": "blob",
+        "id": "c33551e7af8308e28acd0a3953a752c2",
+        "bytes": 1946,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/ima.svg": {
+        "store": "blob",
+        "id": "24e3b002cc2426630f83f65dd6a9aaf7",
+        "bytes": 2597,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/localizacao.svg": {
+        "store": "blob",
+        "id": "3c1474089b8f6c7ec6c2bcd4fb1c5b86",
+        "bytes": 3074,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/loja.svg": {
+        "store": "blob",
+        "id": "c3bdbfb0854885edace285864947d435",
+        "bytes": 2507,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/manometro.svg": {
+        "store": "blob",
+        "id": "cf9b2425a2e5fe7f616ac37a4658971a",
+        "bytes": 4524,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/meta.svg": {
+        "store": "blob",
+        "id": "0843251b57436e34607fbd0300fcef02",
+        "bytes": 5377,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/moeda.svg": {
+        "store": "blob",
+        "id": "df0eaf21c8cdd51bed5ff285cec1aaed",
+        "bytes": 4073,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/pagamento.svg": {
+        "store": "blob",
+        "id": "7914ee0255916f0c6ed37008fd801194",
+        "bytes": 2753,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/painel.svg": {
+        "store": "blob",
+        "id": "cc831b60426cec1789c50b7428d07f79",
+        "bytes": 5666,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/partida.svg": {
+        "store": "blob",
+        "id": "d68856816a55ee7ce06b980b85676f83",
+        "bytes": 5248,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/pistao.svg": {
+        "store": "blob",
+        "id": "7e247152d02f53303e7a94527dc09842",
+        "bytes": 2565,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/porca.svg": {
+        "store": "blob",
+        "id": "7c772f1cb585665bdb00f4c9ab349412",
+        "bytes": 1604,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/rota.svg": {
+        "store": "blob",
+        "id": "01695c972683f871690ad01316a3f890",
+        "bytes": 2824,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/tempo.svg": {
+        "store": "blob",
+        "id": "f8bd0073163f80d310b11f1416162726",
+        "bytes": 3073,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/termometro.svg": {
+        "store": "blob",
+        "id": "e114f5df8204b83bb7e93c2d124ea5c3",
+        "bytes": 4431,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/trofeu.svg": {
+        "store": "blob",
+        "id": "0c3246441011aae651edd70d8cfecf0c",
+        "bytes": 4367,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones-solidos/valvula.svg": {
+        "store": "blob",
+        "id": "4084a0d2e395c8ace3b375323e1796d0",
+        "bytes": 2100,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones/alavanca.svg": {
+        "store": "blob",
+        "id": "6f24ba16b16a93a63def93441a933582",
+        "bytes": 706,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones/braco.svg": {
+        "store": "blob",
+        "id": "6684c690ab888baa2950c20c9d7e72c4",
+        "bytes": 996,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones/chave.svg": {
+        "store": "blob",
+        "id": "e0efd2d2ff9855057222248973da5b7b",
+        "bytes": 500,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones/cronometro.svg": {
+        "store": "blob",
+        "id": "da7e9b988be5d9680c00f9c97d116c39",
+        "bytes": 708,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones/energia.svg": {
+        "store": "blob",
+        "id": "c165c5abf78fa410b786111f2b5d37df",
+        "bytes": 1441,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones/engrenagem.svg": {
+        "store": "blob",
+        "id": "486050e00ac1e7ff229af745f22972e8",
+        "bytes": 1116,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones/engrenagens.svg": {
+        "store": "blob",
+        "id": "ae85d4f7c37254e4ff9ea893027fe1b0",
+        "bytes": 1573,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones/esteira.svg": {
+        "store": "blob",
+        "id": "85c6c47a639a557ebcefb37efc95221f",
+        "bytes": 867,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones/funil.svg": {
+        "store": "blob",
+        "id": "7bd9e152ecb343c22f63deb93ca82e1d",
+        "bytes": 713,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones/ima.svg": {
+        "store": "blob",
+        "id": "38b6e463dc2edf20886dcb7fe5b42fa8",
+        "bytes": 879,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones/manometro.svg": {
+        "store": "blob",
+        "id": "a95742f2686182c85f4383b2bf43fdc1",
+        "bytes": 785,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones/moeda.svg": {
+        "store": "blob",
+        "id": "1fb463f03e58eeee4f1f2ca9442805e8",
+        "bytes": 1045,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones/painel.svg": {
+        "store": "blob",
+        "id": "d971b65280c446b43c81f6455db9c590",
+        "bytes": 967,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones/partida.svg": {
+        "store": "blob",
+        "id": "1aa62ffb19edd8ec55ac25f25e281e17",
+        "bytes": 632,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones/pistao.svg": {
+        "store": "blob",
+        "id": "03eef350454f30977fe4f3e6adaeabd2",
+        "bytes": 761,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones/porca.svg": {
+        "store": "blob",
+        "id": "23531a69c483afb80ac01079f30b378e",
+        "bytes": 806,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones/termometro.svg": {
+        "store": "blob",
+        "id": "0a2064656cdadc788ea0ff4e0d43da0a",
+        "bytes": 519,
+        "type": "image/svg+xml"
+      },
+      "assets/Icones/valvula.svg": {
+        "store": "blob",
+        "id": "76ccc4fc0b811e9a4fc5516b94f02b5a",
+        "bytes": 652,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-negativo/alvo.svg": {
+        "store": "blob",
+        "id": "66a5c5c942e7598892882c727066d319",
+        "bytes": 1551,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-negativo/conversa.svg": {
+        "store": "blob",
+        "id": "7c87665f559c4cb2ae52f06adbc37ac1",
+        "bytes": 1382,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-negativo/engrenagens.svg": {
+        "store": "blob",
+        "id": "9d5d0cfa244807f462f09656c3648757",
+        "bytes": 3571,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-negativo/foguete.svg": {
+        "store": "blob",
+        "id": "dd648ce898302a48013f480af9ecf3fb",
+        "bytes": 773,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-negativo/funil.svg": {
+        "store": "blob",
+        "id": "49e729c53f8c0086e6cd684814792605",
+        "bytes": 1214,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-negativo/grafico.svg": {
+        "store": "blob",
+        "id": "ff6cc8555ee07f174691eb8de308b028",
+        "bytes": 1537,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-negativo/ima.svg": {
+        "store": "blob",
+        "id": "0f04cfafbdd9e2a0b4c97f5924c4beff",
+        "bytes": 1415,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-negativo/localizacao.svg": {
+        "store": "blob",
+        "id": "24cb1453724e49c8a7370d823d01bd04",
+        "bytes": 713,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-negativo/maleta.svg": {
+        "store": "blob",
+        "id": "9981d7019a6a1b78948bbb2b97500e33",
+        "bytes": 989,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-negativo/megafone.svg": {
+        "store": "blob",
+        "id": "68846bbfa9267a4f02bd04cbe4301e9e",
+        "bytes": 1563,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-negativo/moedas.svg": {
+        "store": "blob",
+        "id": "81a8079396bcea839ac2260dba928e44",
+        "bytes": 2757,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-negativo/trofeu.svg": {
+        "store": "blob",
+        "id": "33c347ab0d0d5a589db835a5a904f530",
+        "bytes": 1383,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-pattern-negativo/alvo.svg": {
+        "store": "blob",
+        "id": "289e92230d9160ff51e2ec56bc55160f",
+        "bytes": 8220,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-pattern-negativo/conversa.svg": {
+        "store": "blob",
+        "id": "0173c4b9b897c9ee8fe9b39db49099f1",
+        "bytes": 4914,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-pattern-negativo/engrenagens.svg": {
+        "store": "blob",
+        "id": "12a23f9f761305ea70aa72abd46d37ec",
+        "bytes": 8025,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-pattern-negativo/foguete.svg": {
+        "store": "blob",
+        "id": "0932ba3879a031e44fc7c1448d41ea23",
+        "bytes": 4287,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-pattern-negativo/funil.svg": {
+        "store": "blob",
+        "id": "bc2cfc6a66c06f1f06670518cfa1db33",
+        "bytes": 3608,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-pattern-negativo/grafico.svg": {
+        "store": "blob",
+        "id": "718159c08e2c7ab5b71b9fdc9cb92a6b",
+        "bytes": 2855,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-pattern-negativo/ima.svg": {
+        "store": "blob",
+        "id": "1956aa7bbcfd12ed495513acfa51c16f",
+        "bytes": 4407,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-pattern-negativo/localizacao.svg": {
+        "store": "blob",
+        "id": "7564145202bdcdd684df43e48aa6ad67",
+        "bytes": 3996,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-pattern-negativo/maleta.svg": {
+        "store": "blob",
+        "id": "873783dfd6fe880cab72711c75821617",
+        "bytes": 3433,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-pattern-negativo/megafone.svg": {
+        "store": "blob",
+        "id": "0df44c5b21c6340615176f74f9d626d0",
+        "bytes": 4309,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-pattern-negativo/moedas.svg": {
+        "store": "blob",
+        "id": "02e320b3546e3e5f87bc1502b36013ec",
+        "bytes": 10608,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-pattern-negativo/trofeu.svg": {
+        "store": "blob",
+        "id": "80b6376e72851095ea74b056de44aca2",
+        "bytes": 5154,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-pattern/alvo.svg": {
+        "store": "blob",
+        "id": "309bd945a47675340a527beb5e0892d5",
+        "bytes": 8220,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-pattern/conversa.svg": {
+        "store": "blob",
+        "id": "fd408a4024beb6c55d84594ceae4351a",
+        "bytes": 4914,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-pattern/engrenagens.svg": {
+        "store": "blob",
+        "id": "54bd477ed2fc1ba82e4e0991a8c17833",
+        "bytes": 8025,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-pattern/foguete.svg": {
+        "store": "blob",
+        "id": "b3fec7570c15bf464ca45ac7dcaa294c",
+        "bytes": 4287,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-pattern/funil.svg": {
+        "store": "blob",
+        "id": "866e0e482d658f7af057f898fe87d87a",
+        "bytes": 3608,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-pattern/grafico.svg": {
+        "store": "blob",
+        "id": "755399be36c3bf029baadd6e35c93dca",
+        "bytes": 2855,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-pattern/ima.svg": {
+        "store": "blob",
+        "id": "8924d39cd74c86530b8fd612dbbb8dc5",
+        "bytes": 4407,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-pattern/localizacao.svg": {
+        "store": "blob",
+        "id": "7537ddf62ae3c3ad979674fb137b89cd",
+        "bytes": 3996,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-pattern/maleta.svg": {
+        "store": "blob",
+        "id": "186b0313b37e769f3b9f1343bfcaefee",
+        "bytes": 3433,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-pattern/megafone.svg": {
+        "store": "blob",
+        "id": "5f675f42352ab0a5debd9d723cb5e69d",
+        "bytes": 4309,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-pattern/moedas.svg": {
+        "store": "blob",
+        "id": "e53925f78f78ba7d8878c9f3c06bcf5f",
+        "bytes": 10608,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-pattern/trofeu.svg": {
+        "store": "blob",
+        "id": "bb6695437df868966a036b25213ec8cd",
+        "bytes": 5154,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-sem-sombra-negativo/alvo.svg": {
+        "store": "blob",
+        "id": "4890468835354cca4cb0464aad5bb07f",
+        "bytes": 1166,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-sem-sombra-negativo/conversa.svg": {
+        "store": "blob",
+        "id": "b283d38b74c83f54d3350a88276cbfe1",
+        "bytes": 1062,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-sem-sombra-negativo/engrenagens.svg": {
+        "store": "blob",
+        "id": "e4aa5f32c5d83fde3cc3465e7d1735cb",
+        "bytes": 2079,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-sem-sombra-negativo/foguete.svg": {
+        "store": "blob",
+        "id": "db7ec30aa8750f9c8694880769020e48",
+        "bytes": 646,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-sem-sombra-negativo/funil.svg": {
+        "store": "blob",
+        "id": "f571d156096d0569c9a29a9e9aeb31fb",
+        "bytes": 926,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-sem-sombra-negativo/grafico.svg": {
+        "store": "blob",
+        "id": "cdad7b752c30f7775df1745d7d3370ba",
+        "bytes": 974,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-sem-sombra-negativo/ima.svg": {
+        "store": "blob",
+        "id": "cdf30f3de3b1857dea601a9067b1bd08",
+        "bytes": 758,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-sem-sombra-negativo/localizacao.svg": {
+        "store": "blob",
+        "id": "5a2a5945647e93ddcdc88e68db1a0693",
+        "bytes": 572,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-sem-sombra-negativo/maleta.svg": {
+        "store": "blob",
+        "id": "3e943254556f680288c540654fc0eea5",
+        "bytes": 684,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-sem-sombra-negativo/megafone.svg": {
+        "store": "blob",
+        "id": "ac7bc0397cd92841179c788af0adb16b",
+        "bytes": 1021,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-sem-sombra-negativo/moedas.svg": {
+        "store": "blob",
+        "id": "03d8ba2e68da85d7d0e31a6a14df5c9b",
+        "bytes": 2169,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-sem-sombra-negativo/trofeu.svg": {
+        "store": "blob",
+        "id": "7e7e97200d5d0f0672db58e2e9b623c5",
+        "bytes": 916,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-sem-sombra/alvo.svg": {
+        "store": "blob",
+        "id": "00c1ea513ee90acf604b6cd0cea9f40e",
+        "bytes": 1156,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-sem-sombra/conversa.svg": {
+        "store": "blob",
+        "id": "049fd8fb761d3282611ff93357b3d5c5",
+        "bytes": 1052,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-sem-sombra/engrenagens.svg": {
+        "store": "blob",
+        "id": "9170a65b5ae366e9ae5f952c498868dd",
+        "bytes": 2069,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-sem-sombra/foguete.svg": {
+        "store": "blob",
+        "id": "32e3a27fe5de43e9ec07d839d1dcdbd3",
+        "bytes": 636,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-sem-sombra/funil.svg": {
+        "store": "blob",
+        "id": "9c0cab6c2e43987bbf4eff73defc1080",
+        "bytes": 916,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-sem-sombra/grafico.svg": {
+        "store": "blob",
+        "id": "a1ddc356f53b74a5cf7d4a7ccc2b1ada",
+        "bytes": 964,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-sem-sombra/ima.svg": {
+        "store": "blob",
+        "id": "b22137434b8dcb79591f08cbc6128d04",
+        "bytes": 748,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-sem-sombra/localizacao.svg": {
+        "store": "blob",
+        "id": "a5cde48d0f0f3bcf2cd21ae1a510ecb8",
+        "bytes": 562,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-sem-sombra/maleta.svg": {
+        "store": "blob",
+        "id": "6c9d91458010fb800bd7d5a7818a4096",
+        "bytes": 674,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-sem-sombra/megafone.svg": {
+        "store": "blob",
+        "id": "941477d7bcbeb21f7f3b543e810cdf81",
+        "bytes": 1011,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-sem-sombra/moedas.svg": {
+        "store": "blob",
+        "id": "7da4ea91953c5ec5c827616490cfc02b",
+        "bytes": 2159,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes-sem-sombra/trofeu.svg": {
+        "store": "blob",
+        "id": "f7d401f29817e155f493eb97579f90b9",
+        "bytes": 906,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes/alvo.svg": {
+        "store": "blob",
+        "id": "455993cffb806d7ad22035b224ca3398",
+        "bytes": 1541,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes/conversa.svg": {
+        "store": "blob",
+        "id": "8dbcc59dc31f193dbfc68abfdbc2f2fb",
+        "bytes": 1372,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes/engrenagens.svg": {
+        "store": "blob",
+        "id": "54e6d664e7443f067c6e6c3c054b3041",
+        "bytes": 3561,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes/foguete.svg": {
+        "store": "blob",
+        "id": "8ed6f82d027d94ea73464fb9822283ad",
+        "bytes": 763,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes/funil.svg": {
+        "store": "blob",
+        "id": "80d9cb3b48b3cd538b359f772780bc84",
+        "bytes": 1204,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes/grafico.svg": {
+        "store": "blob",
+        "id": "bf26cccdf26d0f99535d175a0e2b2452",
+        "bytes": 1527,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes/ima.svg": {
+        "store": "blob",
+        "id": "76d8416c9155702f7d3e311073797c97",
+        "bytes": 1405,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes/localizacao.svg": {
+        "store": "blob",
+        "id": "2c5ab37eae3dd92feb95ce3f43b83fe5",
+        "bytes": 703,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes/maleta.svg": {
+        "store": "blob",
+        "id": "8ac68e646644d58a9467889999a82c5a",
+        "bytes": 979,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes/megafone.svg": {
+        "store": "blob",
+        "id": "12dcb8a56462ed3cd87f72fdd7fe702d",
+        "bytes": 1553,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes/moedas.svg": {
+        "store": "blob",
+        "id": "ad1002442dac4e8088f3e04a7fc7eba1",
+        "bytes": 2747,
+        "type": "image/svg+xml"
+      },
+      "assets/Ilustracoes/trofeu.svg": {
+        "store": "blob",
+        "id": "815e089fc04fd3763fab7fd75c6f6f5f",
+        "bytes": 1373,
+        "type": "image/svg+xml"
+      },
+      "assets/Logos/spl-avatar.svg": {
+        "store": "blob",
+        "id": "1a48b5baa12f32add90478d1ed5c6013",
+        "bytes": 1163,
+        "type": "image/svg+xml"
+      },
+      "assets/Logos/spl-simbolo-aco.svg": {
+        "store": "blob",
+        "id": "425e399d61eb36fc3eed08d5d0d62d2e",
+        "bytes": 1066,
+        "type": "image/svg+xml"
+      },
+      "assets/Logos/spl-simbolo-branco.svg": {
+        "store": "blob",
+        "id": "a83376559a0eb5d7750953391d0a9624",
+        "bytes": 1066,
+        "type": "image/svg+xml"
+      },
+      "assets/Logos/spl-simbolo-marinho.svg": {
+        "store": "blob",
+        "id": "e0d48267e19474578c88acb7de74689f",
+        "bytes": 1066,
+        "type": "image/svg+xml"
+      },
+      "assets/Logos/spl-vendas-branco.svg": {
+        "store": "blob",
+        "id": "b1489d60f60593a20b522ebda17d482f",
+        "bytes": 4584,
+        "type": "image/svg+xml"
+      },
+      "assets/Logos/spl-vendas-cor.svg": {
+        "store": "blob",
+        "id": "b7a4a5776940afdcc1bce9fb2d65971d",
+        "bytes": 4584,
+        "type": "image/svg+xml"
+      },
+      "assets/Logos/spl-vendas-marinho.svg": {
+        "store": "blob",
+        "id": "22083905ca30e345d74075ba5b96d270",
+        "bytes": 4584,
+        "type": "image/svg+xml"
+      },
+      "assets/Logos/spl-vendas-negativo.svg": {
+        "store": "blob",
+        "id": "0f738f918d0d32b740fea3aeff7efabd",
+        "bytes": 4584,
+        "type": "image/svg+xml"
+      },
+      "assets/Logos/spl-vendas-preto.svg": {
+        "store": "blob",
+        "id": "21b7e217023a9233997546dcc7aff26f",
+        "bytes": 4584,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-comercial/pattern-comercial-claro-modulo.pdf": {
+        "store": "blob",
+        "id": "60692deb40f8f970425a828c5162bccd",
+        "bytes": 9213,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-comercial/pattern-comercial-claro-modulo.svg": {
+        "store": "blob",
+        "id": "cd2495875db3417ff291a06e3524e7c6",
+        "bytes": 27212,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-comercial/pattern-comercial-marinho-modulo.pdf": {
+        "store": "blob",
+        "id": "19a10a2f727149d2df986404ccb1e2cf",
+        "bytes": 9242,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-comercial/pattern-comercial-marinho-modulo.svg": {
+        "store": "blob",
+        "id": "8a8a678d2922486492711f30190ad99c",
+        "bytes": 27214,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-comercial/pattern-comercial-original-modulo.pdf": {
+        "store": "blob",
+        "id": "9451c15c5a656afddde32f93fd899cdb",
+        "bytes": 9219,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-comercial/pattern-comercial-original-modulo.svg": {
+        "store": "blob",
+        "id": "71f3388d11324f75373863e416d8922c",
+        "bytes": 27215,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-comercial/pattern-comercial-tom-modulo.pdf": {
+        "store": "blob",
+        "id": "4ccce354c649b4dc65b40d4490a2c4fb",
+        "bytes": 9239,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-comercial/pattern-comercial-tom-modulo.svg": {
+        "store": "blob",
+        "id": "4393af50b030990c7e4e0a1a98d55383",
+        "bytes": 27210,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-a-branco.pdf": {
+        "store": "blob",
+        "id": "1e0d64d2e351b845623074db6598c7b2",
+        "bytes": 14628,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-a-branco.png": {
+        "store": "blob",
+        "id": "1a0afa9a78fded908f2eb5e921145118",
+        "bytes": 302256,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-a-branco.svg": {
+        "store": "blob",
+        "id": "b240f4bb5abea459df1668ead0a77ae1",
+        "bytes": 28149,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-a-marinho.pdf": {
+        "store": "blob",
+        "id": "2759e6cccbd33c946edd806f0a62d4fb",
+        "bytes": 14647,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-a-marinho.png": {
+        "store": "blob",
+        "id": "f90a1e6497771ed16872cf1ee66b42a0",
+        "bytes": 290773,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-a-marinho.svg": {
+        "store": "blob",
+        "id": "ce746f287cb24b8d983f65674ec5772c",
+        "bytes": 28124,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-b-branco.pdf": {
+        "store": "blob",
+        "id": "1947cec2688cc15a1513b122f63c6a95",
+        "bytes": 11132,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-b-branco.png": {
+        "store": "blob",
+        "id": "999adae88ee4f694aa7b6fb392985e96",
+        "bytes": 263826,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-b-branco.svg": {
+        "store": "blob",
+        "id": "8494f57d734fe26449d6044b0b054bbb",
+        "bytes": 17868,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-b-marinho.pdf": {
+        "store": "blob",
+        "id": "12551dd6658612cba0acd6c9f4282a25",
+        "bytes": 11141,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-b-marinho.png": {
+        "store": "blob",
+        "id": "de0776c095cfeffb920f73b989bf2f21",
+        "bytes": 250589,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-b-marinho.svg": {
+        "store": "blob",
+        "id": "825180a900e81829a39cf63f0ab759e5",
+        "bytes": 17847,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-c-branco.pdf": {
+        "store": "blob",
+        "id": "c72beb16783966684308d0f7aee5ba0f",
+        "bytes": 13175,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-c-branco.png": {
+        "store": "blob",
+        "id": "af3e62d3afbd9d2a6a2b22f99fa95319",
+        "bytes": 282162,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-c-branco.svg": {
+        "store": "blob",
+        "id": "12efe472729c8040bf1c4232e697e4ef",
+        "bytes": 26475,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-c-marinho.pdf": {
+        "store": "blob",
+        "id": "f5531992350d7030eaddb53cf24787a0",
+        "bytes": 13179,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-c-marinho.png": {
+        "store": "blob",
+        "id": "0291fb20c0f207c2a2bc4011fb50eed7",
+        "bytes": 268789,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-c-marinho.svg": {
+        "store": "blob",
+        "id": "ec0f1a45808c5c76aaae7b819f6264fe",
+        "bytes": 26421,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-d-branco.pdf": {
+        "store": "blob",
+        "id": "b37ca6956f89f2b2f490e05d2a283f24",
+        "bytes": 11355,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-d-branco.png": {
+        "store": "blob",
+        "id": "16ba3afb84c2c39e0a0ff9c12bc69df1",
+        "bytes": 263913,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-d-branco.svg": {
+        "store": "blob",
+        "id": "2ff3240531ba5c486dcd593baeb826b0",
+        "bytes": 17939,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-d-marinho.pdf": {
+        "store": "blob",
+        "id": "70deb48bdee8e22d59d8a64c2655fc72",
+        "bytes": 11360,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-d-marinho.png": {
+        "store": "blob",
+        "id": "600cb48f13f4e4458464b9a98d2e6fd8",
+        "bytes": 250201,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-d-marinho.svg": {
+        "store": "blob",
+        "id": "fa590322375079960315957a578a254a",
+        "bytes": 17924,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-intercalado-branco.pdf": {
+        "store": "blob",
+        "id": "4ea402cc48659f5d54c9f74b48a8da8f",
+        "bytes": 65877,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-intercalado-branco.png": {
+        "store": "blob",
+        "id": "3e7d67a1bbdff1690eb2e3be351a0b7f",
+        "bytes": 555492,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-intercalado-branco.svg": {
+        "store": "blob",
+        "id": "20db4a504576fa08b8f90032c78f6905",
+        "bytes": 106513,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-intercalado-marinho.pdf": {
+        "store": "blob",
+        "id": "9dd5ad31f611285c9a6b0c623840c2d3",
+        "bytes": 65877,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-intercalado-marinho.png": {
+        "store": "blob",
+        "id": "7574da585107fbfd084bc34aa8544e46",
+        "bytes": 536878,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-intercalado-marinho.svg": {
+        "store": "blob",
+        "id": "7f5e17c3cd816d1da346681bec05b718",
+        "bytes": 106470,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-montagem-branco.pdf": {
+        "store": "blob",
+        "id": "3d6e5e4f1f110fc0b2207547121e1a9a",
+        "bytes": 45992,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-montagem-branco.png": {
+        "store": "blob",
+        "id": "416e7a9fd5500e478e98d2bcecd749f2",
+        "bytes": 857215,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-montagem-branco.svg": {
+        "store": "blob",
+        "id": "3ee07e5044eac6d4314d795230c59732",
+        "bytes": 91010,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-montagem-marinho.pdf": {
+        "store": "blob",
+        "id": "750472165d7653d2a93d831aad70d193",
+        "bytes": 45988,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-montagem-marinho.png": {
+        "store": "blob",
+        "id": "58e73674327c64f6c952f98280451c20",
+        "bytes": 827592,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-ilustrado/pattern-institucional-ilustrado-montagem-marinho.svg": {
+        "store": "blob",
+        "id": "c6046f7ea0fbe0da7db551d79da738bc",
+        "bytes": 90967,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulo-1-branco.pdf": {
+        "store": "blob",
+        "id": "f087215900231702d95bb3e3c5e7b7be",
+        "bytes": 6103,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulo-1-branco.png": {
+        "store": "blob",
+        "id": "656f0a35d079ec5d447257ece65e679a",
+        "bytes": 242835,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulo-1-branco.svg": {
+        "store": "blob",
+        "id": "3f116c76befd56f9063cb4dd535031d2",
+        "bytes": 3690,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulo-1-marinho.pdf": {
+        "store": "blob",
+        "id": "111f7a7263aec7357db10e0dc3529d2a",
+        "bytes": 6116,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulo-1-marinho.png": {
+        "store": "blob",
+        "id": "0f1d631efab26602530942e50d14855d",
+        "bytes": 224595,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulo-1-marinho.svg": {
+        "store": "blob",
+        "id": "5fe9ed7a8b97709fbfcc8300397e0ea1",
+        "bytes": 3691,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulo-2-branco.pdf": {
+        "store": "blob",
+        "id": "07c1745f3abef4edcfe553a5fde67720",
+        "bytes": 6103,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulo-2-branco.png": {
+        "store": "blob",
+        "id": "d49a35f45cad71bfdabcbe086d20b84d",
+        "bytes": 249630,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulo-2-branco.svg": {
+        "store": "blob",
+        "id": "399a234e595f7006c79a1fc39de540be",
+        "bytes": 3673,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulo-2-marinho.pdf": {
+        "store": "blob",
+        "id": "38abe6e7041cbfca99ea15a5a4f7ca70",
+        "bytes": 6116,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulo-2-marinho.png": {
+        "store": "blob",
+        "id": "e3d0156bcf7c005ac5db48f67ef9097f",
+        "bytes": 229124,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulo-2-marinho.svg": {
+        "store": "blob",
+        "id": "62883d8600aaaa4eb69dd845085ed8b2",
+        "bytes": 3674,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulo-3-branco.pdf": {
+        "store": "blob",
+        "id": "b2bf0965fecf500a62fd6fd0e3db3d64",
+        "bytes": 6097,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulo-3-branco.png": {
+        "store": "blob",
+        "id": "7c9eafedddee1ff71d67da3b4300b45d",
+        "bytes": 244950,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulo-3-branco.svg": {
+        "store": "blob",
+        "id": "f8e70b677fc3386aaeaaf1c18abbb539",
+        "bytes": 3679,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulo-3-marinho.pdf": {
+        "store": "blob",
+        "id": "8a8d860ca0aa0aaf9f6c803f22c2a4ae",
+        "bytes": 6111,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulo-3-marinho.png": {
+        "store": "blob",
+        "id": "64678b22d0a79e05e5cd875ad9f80139",
+        "bytes": 225820,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulo-3-marinho.svg": {
+        "store": "blob",
+        "id": "f0c6d50177827a68622a8fd74b7d9ae0",
+        "bytes": 3680,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulo-4-branco.pdf": {
+        "store": "blob",
+        "id": "82edcd32818110acb0c39dac4c6dcbb0",
+        "bytes": 6045,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulo-4-branco.png": {
+        "store": "blob",
+        "id": "23db76ffd11d9464d5f8714c4021d710",
+        "bytes": 241562,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulo-4-branco.svg": {
+        "store": "blob",
+        "id": "6b207a1c3fa104a30697bcf7587336dd",
+        "bytes": 3666,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulo-4-marinho.pdf": {
+        "store": "blob",
+        "id": "74e3c4203eca91fa3322b2f5b8178e1a",
+        "bytes": 6057,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulo-4-marinho.png": {
+        "store": "blob",
+        "id": "28fcce98729483ec63cc33f95db9b07d",
+        "bytes": 227325,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulo-4-marinho.svg": {
+        "store": "blob",
+        "id": "41964f1d82374330cd64c6e74311892f",
+        "bytes": 3667,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulos-2x2-branco.pdf": {
+        "store": "blob",
+        "id": "1e42b9c2d0d30469e863a0e6659227c1",
+        "bytes": 20419,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulos-2x2-branco.png": {
+        "store": "blob",
+        "id": "b63732f772f630988eb65bdf738f4f0e",
+        "bytes": 886290,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulos-2x2-branco.svg": {
+        "store": "blob",
+        "id": "300c8d8085bbe04c7250d8e87a0f1958",
+        "bytes": 13054,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulos-2x2-marinho.pdf": {
+        "store": "blob",
+        "id": "52299c9b8971e6e996b7bda2fd7ac62f",
+        "bytes": 20429,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulos-2x2-marinho.png": {
+        "store": "blob",
+        "id": "b9cedeacb8b820e50308cd284c230a5f",
+        "bytes": 825741,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulos-2x2-marinho.svg": {
+        "store": "blob",
+        "id": "e25d4414c64846d0142957098fdbcb1f",
+        "bytes": 13055,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulos-4x2-branco.pdf": {
+        "store": "blob",
+        "id": "6ae71441acd559f20b2533d46ec9169f",
+        "bytes": 41464,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulos-4x2-branco.png": {
+        "store": "blob",
+        "id": "b37826b468cf215d6bb7f07f6da89bde",
+        "bytes": 705169,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulos-4x2-branco.svg": {
+        "store": "blob",
+        "id": "df9074754f2286c614cdddc270ef1996",
+        "bytes": 25523,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulos-4x2-marinho.pdf": {
+        "store": "blob",
+        "id": "9e3d3af41e5930bee54f24718bb93fc5",
+        "bytes": 41477,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulos-4x2-marinho.png": {
+        "store": "blob",
+        "id": "8341935ad9bc9caa618609491481218a",
+        "bytes": 662868,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-modulos/pattern-institucional-modulos-4x2-marinho.svg": {
+        "store": "blob",
+        "id": "0a2399124960bd527707d53dc0ffb522",
+        "bytes": 25524,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-2x2-branco.pdf": {
+        "store": "blob",
+        "id": "c22a5f1e58de44c5cc5d877f9a2d5633",
+        "bytes": 22506,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-2x2-branco.png": {
+        "store": "blob",
+        "id": "02c2d14d622cd67aae919b6e23a5ec40",
+        "bytes": 917662,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-2x2-branco.svg": {
+        "store": "blob",
+        "id": "e049cf4b323635caed6df3c0f2f78c5d",
+        "bytes": 17016,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-2x2-marinho.pdf": {
+        "store": "blob",
+        "id": "1625c026a1e834b648998d3b9b116ad9",
+        "bytes": 22517,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-2x2-marinho.png": {
+        "store": "blob",
+        "id": "178b3e7b8a172c4d32a508dd52a44615",
+        "bytes": 861483,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-2x2-marinho.svg": {
+        "store": "blob",
+        "id": "574f1c6960c61f5cfac845d5faf8398c",
+        "bytes": 17017,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-4x2-branco.pdf": {
+        "store": "blob",
+        "id": "453f50b414449b4133abda6b2cd54845",
+        "bytes": 45125,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-4x2-branco.png": {
+        "store": "blob",
+        "id": "0710c8f1a94d7b590b68309e9278eea6",
+        "bytes": 723366,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-4x2-branco.svg": {
+        "store": "blob",
+        "id": "cec1ef70dc8873063a2f5ebd3d6a5f32",
+        "bytes": 33439,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-4x2-marinho.pdf": {
+        "store": "blob",
+        "id": "8915b0fbb16ab3cba2c7323805137bb2",
+        "bytes": 45138,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-4x2-marinho.png": {
+        "store": "blob",
+        "id": "37649232758090f40e8f3bf9455196ed",
+        "bytes": 683408,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-4x2-marinho.svg": {
+        "store": "blob",
+        "id": "a6a4346caf5394fae0b5c97badd3bda8",
+        "bytes": 33440,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-1-branco.pdf": {
+        "store": "blob",
+        "id": "420cd6229f79f693219cec14eb8b7341",
+        "bytes": 6684,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-1-branco.png": {
+        "store": "blob",
+        "id": "676a86abbc8da69b2ca5c1e765a6b692",
+        "bytes": 251036,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-1-branco.svg": {
+        "store": "blob",
+        "id": "b33a72fa04f186bf58d0006397652936",
+        "bytes": 4644,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-1-marinho.pdf": {
+        "store": "blob",
+        "id": "c7e2e0295e4b5fb2eef535fb8ec16109",
+        "bytes": 6701,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-1-marinho.png": {
+        "store": "blob",
+        "id": "63eddd89df994b8a4871e327bc6a5158",
+        "bytes": 233142,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-1-marinho.svg": {
+        "store": "blob",
+        "id": "c2424c42286b927980338c81610df63d",
+        "bytes": 4645,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-2-branco.pdf": {
+        "store": "blob",
+        "id": "874d7d58a0508e915c2be47f40b1a96c",
+        "bytes": 6688,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-2-branco.png": {
+        "store": "blob",
+        "id": "4b4202f534da0e182bc567a95b8b622c",
+        "bytes": 257122,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-2-branco.svg": {
+        "store": "blob",
+        "id": "3b1da847ff0ed0b9032037dfc409f358",
+        "bytes": 4720,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-2-marinho.pdf": {
+        "store": "blob",
+        "id": "dfe0f7937471f0a162c7ebc879a07861",
+        "bytes": 6704,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-2-marinho.png": {
+        "store": "blob",
+        "id": "597caa327798eb16eb0aa7c3046483b5",
+        "bytes": 237974,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-2-marinho.svg": {
+        "store": "blob",
+        "id": "5a634856d71cedb592f20d122310a91f",
+        "bytes": 4721,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-3-branco.pdf": {
+        "store": "blob",
+        "id": "6b97d4fa30fdb23575b4d699175d0b00",
+        "bytes": 6695,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-3-branco.png": {
+        "store": "blob",
+        "id": "0f56b6ca23c1f69a3cc9c9dcf51c8d81",
+        "bytes": 253300,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-3-branco.svg": {
+        "store": "blob",
+        "id": "9649a149eb6b41300cc7288b6d854843",
+        "bytes": 4694,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-3-marinho.pdf": {
+        "store": "blob",
+        "id": "d334d176d6624e524598a19154256378",
+        "bytes": 6712,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-3-marinho.png": {
+        "store": "blob",
+        "id": "d56944f946e0e57964a6494cc3fa39ff",
+        "bytes": 234264,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-3-marinho.svg": {
+        "store": "blob",
+        "id": "295b8919fc1e992518facad10bafbd76",
+        "bytes": 4695,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-4-branco.pdf": {
+        "store": "blob",
+        "id": "7f0004384023f49900986af5297bccff",
+        "bytes": 6617,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-4-branco.png": {
+        "store": "blob",
+        "id": "1b93e2dd9a279a7b7b5819cf4b77ea1c",
+        "bytes": 249646,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-4-branco.svg": {
+        "store": "blob",
+        "id": "70c2f97a86fbd1d1791ca297537cb112",
+        "bytes": 4652,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-4-marinho.pdf": {
+        "store": "blob",
+        "id": "888918d8a338b31fa4db36a2634f48bc",
+        "bytes": 6633,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-4-marinho.png": {
+        "store": "blob",
+        "id": "02d4ea7bec0fa05eda5b5c78dc2abe77",
+        "bytes": 235782,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional-simbolo/pattern-institucional-simbolo-modulo-4-marinho.svg": {
+        "store": "blob",
+        "id": "bcba855307e49c4edc9b8bb074493945",
+        "bytes": 4653,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional/pattern-institucional-branco.pdf": {
+        "store": "blob",
+        "id": "19d690406f1b2b2fa62d57bb394f6e0e",
+        "bytes": 4550,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional/pattern-institucional-branco.png": {
+        "store": "blob",
+        "id": "5307477589342982e7bc0afc43635aa4",
+        "bytes": 242835,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional/pattern-institucional-branco.svg": {
+        "store": "blob",
+        "id": "5e7a95893c2c5812f85efd740702a21a",
+        "bytes": 3687,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional/pattern-institucional-claro.pdf": {
+        "store": "blob",
+        "id": "a4d6882d42335b20127993aad6e8437f",
+        "bytes": 4543,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional/pattern-institucional-claro.png": {
+        "store": "blob",
+        "id": "80f946cb3c951a6754336bf0423aaeb6",
+        "bytes": 168424,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional/pattern-institucional-claro.svg": {
+        "store": "blob",
+        "id": "e15aedbba27d669aaff3ac7921471ab9",
+        "bytes": 3679,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional/pattern-institucional-dissolucao-branco.png": {
+        "store": "blob",
+        "id": "e3f406b7b6aa21186c85ceec33b1f36a",
+        "bytes": 161778,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional/pattern-institucional-dissolucao-branco.svg": {
+        "store": "blob",
+        "id": "0aea3f555e6492365523603ef67a23b8",
+        "bytes": 2645,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional/pattern-institucional-dissolucao-marinho.png": {
+        "store": "blob",
+        "id": "ec597d9cfc9e4a51a13e066e650cf1fe",
+        "bytes": 153572,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional/pattern-institucional-dissolucao-marinho.svg": {
+        "store": "blob",
+        "id": "9a36378dbcf42d162fc32f51a0ea8f6f",
+        "bytes": 2646,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional/pattern-institucional-faixa-branco.png": {
+        "store": "blob",
+        "id": "c464d3020db4b948d182a83fd3a464a0",
+        "bytes": 42398,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional/pattern-institucional-faixa-branco.svg": {
+        "store": "blob",
+        "id": "9af56b3e2424b1f0ad04e036050390fc",
+        "bytes": 1052,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional/pattern-institucional-faixa-marinho.png": {
+        "store": "blob",
+        "id": "45fe6cfa101a67ecc3263b0e7206dba8",
+        "bytes": 38603,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional/pattern-institucional-faixa-marinho.svg": {
+        "store": "blob",
+        "id": "4dbf84cdd02ce66264862809ac0cd9d7",
+        "bytes": 1053,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional/pattern-institucional-marinho.pdf": {
+        "store": "blob",
+        "id": "c5a74b42980599e3d4c87c471c64450c",
+        "bytes": 4562,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional/pattern-institucional-marinho.png": {
+        "store": "blob",
+        "id": "0880cfb2e23da981cea8fd4fed1286f8",
+        "bytes": 224595,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional/pattern-institucional-marinho.svg": {
+        "store": "blob",
+        "id": "f3b5fec2e7d30a5c0d5b48774d8ac962",
+        "bytes": 3688,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional/pattern-institucional-pecas.png": {
+        "store": "blob",
+        "id": "80e9ed772e5871ed87560060e169f598",
+        "bytes": 24652,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional/pattern-institucional-pecas.svg": {
+        "store": "blob",
+        "id": "ed622481f62d581f93f22ea444650524",
+        "bytes": 1090,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional/pattern-institucional-recorte-branco.png": {
+        "store": "blob",
+        "id": "5a0f4f19299d612c6ce8ec44f6bc49a2",
+        "bytes": 155343,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional/pattern-institucional-recorte-branco.svg": {
+        "store": "blob",
+        "id": "f30236cfe8cc68d6c35a49a997a8f5b5",
+        "bytes": 2355,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional/pattern-institucional-recorte-marinho.png": {
+        "store": "blob",
+        "id": "057d41fcf61d9e7f543f6c34c6de050a",
+        "bytes": 143483,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional/pattern-institucional-recorte-marinho.svg": {
+        "store": "blob",
+        "id": "50fd6567f57358945163f077bf08ef98",
+        "bytes": 2356,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern-institucional/pattern-institucional-tom.pdf": {
+        "store": "blob",
+        "id": "4dd8c604503809ff2038a20e55420838",
+        "bytes": 4525,
+        "type": "application/pdf"
+      },
+      "assets/Pattern-institucional/pattern-institucional-tom.png": {
+        "store": "blob",
+        "id": "1647dd6dfd1650ff6bff97774c3c630a",
+        "bytes": 196160,
+        "type": "image/png"
+      },
+      "assets/Pattern-institucional/pattern-institucional-tom.svg": {
+        "store": "blob",
+        "id": "ad9b82815066b5795056a0e8471ba9e4",
+        "bytes": 3585,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern/pattern-spl-ampliado-marinho.png": {
+        "store": "blob",
+        "id": "f41e8c5d99bd26ca6918bc9455759754",
+        "bytes": 82460,
+        "type": "image/png"
+      },
+      "assets/Pattern/pattern-spl-ampliado-marinho.svg": {
+        "store": "blob",
+        "id": "4ac2a827ea6048404f959656723492de",
+        "bytes": 1383,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern/pattern-spl-branco.pdf": {
+        "store": "blob",
+        "id": "3c20dde48c04dabc3dd2850e1a48d09c",
+        "bytes": 7653,
+        "type": "application/pdf"
+      },
+      "assets/Pattern/pattern-spl-branco.png": {
+        "store": "blob",
+        "id": "b885e9b6984f466248ad0db58faa0e8e",
+        "bytes": 132876,
+        "type": "image/png"
+      },
+      "assets/Pattern/pattern-spl-branco.svg": {
+        "store": "blob",
+        "id": "782bab53272708694e6c016d15f0959a",
+        "bytes": 7749,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern/pattern-spl-claro.pdf": {
+        "store": "blob",
+        "id": "364b38c29b2233e090dab62c80cc76a8",
+        "bytes": 7654,
+        "type": "application/pdf"
+      },
+      "assets/Pattern/pattern-spl-claro.png": {
+        "store": "blob",
+        "id": "bf9a2fb20ef93a8db7256014567ba207",
+        "bytes": 110277,
+        "type": "image/png"
+      },
+      "assets/Pattern/pattern-spl-claro.svg": {
+        "store": "blob",
+        "id": "e3bf78658dcd8a0ed2a48bb8a2d566ba",
+        "bytes": 7747,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern/pattern-spl-dissolucao-branco.png": {
+        "store": "blob",
+        "id": "97c7e6aaadda203103f0ac09b8b597e8",
+        "bytes": 137700,
+        "type": "image/png"
+      },
+      "assets/Pattern/pattern-spl-dissolucao-branco.svg": {
+        "store": "blob",
+        "id": "78fb758dd99ae5b4b17f66c12272acb9",
+        "bytes": 10519,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern/pattern-spl-dissolucao-marinho.png": {
+        "store": "blob",
+        "id": "71581a24a170de7bf2a4e33442e913a2",
+        "bytes": 140015,
+        "type": "image/png"
+      },
+      "assets/Pattern/pattern-spl-dissolucao-marinho.svg": {
+        "store": "blob",
+        "id": "bcc9f524bfbe662a7a18bec2c6f774b6",
+        "bytes": 10521,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern/pattern-spl-faixa-branco.png": {
+        "store": "blob",
+        "id": "edcda27eeeeaa8539ad34a8f9d2d278b",
+        "bytes": 33048,
+        "type": "image/png"
+      },
+      "assets/Pattern/pattern-spl-faixa-branco.svg": {
+        "store": "blob",
+        "id": "c41c991cc25d8543f8073d2e0e6732cd",
+        "bytes": 2335,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern/pattern-spl-faixa-marinho.png": {
+        "store": "blob",
+        "id": "aaa3c1bb41f28e81f9922743c46451f3",
+        "bytes": 33625,
+        "type": "image/png"
+      },
+      "assets/Pattern/pattern-spl-faixa-marinho.svg": {
+        "store": "blob",
+        "id": "b8d0a0b46f021abde2e6f68f4b209bc1",
+        "bytes": 2337,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern/pattern-spl-marinho.pdf": {
+        "store": "blob",
+        "id": "c3564e44290b9f575a35833582399c08",
+        "bytes": 7667,
+        "type": "application/pdf"
+      },
+      "assets/Pattern/pattern-spl-marinho.png": {
+        "store": "blob",
+        "id": "8a1bfabe86a04a25df59bbafcf207a3b",
+        "bytes": 133787,
+        "type": "image/png"
+      },
+      "assets/Pattern/pattern-spl-marinho.svg": {
+        "store": "blob",
+        "id": "4d0d485de35a8480ed4036a706f4df6e",
+        "bytes": 7751,
+        "type": "image/svg+xml"
+      },
+      "assets/Pattern/pattern-spl-tom.pdf": {
+        "store": "blob",
+        "id": "415325897774c438d307107fd939d42a",
+        "bytes": 7672,
+        "type": "application/pdf"
+      },
+      "assets/Pattern/pattern-spl-tom.png": {
+        "store": "blob",
+        "id": "42269d7bd4f644641483f9ea18da5ee4",
+        "bytes": 126142,
+        "type": "image/png"
+      },
+      "assets/Pattern/pattern-spl-tom.svg": {
+        "store": "blob",
+        "id": "425302d04f1fb87a45696cfe1b61b484",
+        "bytes": 7763,
+        "type": "image/svg+xml"
+      }
+    },
+    "blobBytesUsed": 19853870
+  }
+}

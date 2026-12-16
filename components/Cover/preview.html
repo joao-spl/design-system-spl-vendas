@@ -1,0 +1,45 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>SPL Vendas</title>
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--fundo, #ffffff); color:var(--texto, #072455); font-family:var(--font-texto, "Ridley Grotesk", Arial, sans-serif); overflow:hidden; }
+  .cover { position:relative; width:960px; height:288px; overflow:hidden; }
+  .art { position:absolute; top:0; left:480px; width:480px; height:288px; overflow:hidden; }
+  .art svg { display:block; width:480px; height:288px; }
+  .slab { fill:var(--texto, #072455); }
+  .azul { fill:var(--azul-500, #149cd8); }
+  .coral { fill:var(--coral-500, #ec6d5d); }
+  .tint { fill:var(--linha, #d7dad9); }
+  .words { position:absolute; left:var(--espaco-6, 32px); bottom:var(--espaco-6, 32px); max-width:440px; }
+  .name { margin:0; font-family:var(--font-display, "Ridley Grotesk", Arial, sans-serif); font-weight:800; font-size:96px; line-height:.94; letter-spacing:-.02em; color:var(--texto, #072455); }
+  .tag { margin:var(--espaco-3, 12px) 0 0 4px; font-size:14px; line-height:20px; color:var(--texto-suave, #5b5e5d); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="480 0 480 288" width="480" height="288">
+<!--
+  blocks      texto (marinho-900 no claro, branco no escuro) 192×272 facetado com azul-500 por uma diagonal de 45° (angulo-diagonal), sangrando pelo topo · linha (aco-200 / marinho-700) como a sombra da referência · coral-500 64×64 em triângulo, uma vez: cerca de 35% de 480×288
+  arrangement uma laje alta com a sombra cinza deslocada para baixo e para a esquerda e um satélite coral na base, como as ilustrações
+  pattern     marcadores facetados (azul-500 + texto) em xadrez, de "facetas em marinho e azul separadas por uma diagonal": 15 unidades, passo espaco-6
+  scales      laje 6 × espaco-6 de largura; sombra espaco-4; passo espaco-6; marcador espaco-4; cantos retos (sem raio), como a grade das ilustrações
+-->
+<path class="tint" d="M528 0H544V256H720V272H528Z"/>
+<path class="slab" d="M544 -16H736V64L544 256Z"/>
+<path class="azul" d="M736 64V256H544Z"/>
+<path class="coral" d="M752 192L816 256H752Z"/>
+<path class="azul" d="M776 8H792V24Z"/><path class="slab" d="M776 8L792 24H776Z"/><path class="azul" d="M840 8H856V24Z"/><path class="slab" d="M840 8L856 24H840Z"/><path class="azul" d="M904 8H920V24Z"/><path class="slab" d="M904 8L920 24H904Z"/><path class="azul" d="M808 40H824V56Z"/><path class="slab" d="M808 40L824 56H808Z"/><path class="azul" d="M872 40H888V56Z"/><path class="slab" d="M872 40L888 56H872Z"/><path class="azul" d="M936 40H952V56Z"/><path class="slab" d="M936 40L952 56H936Z"/><path class="azul" d="M776 72H792V88Z"/><path class="slab" d="M776 72L792 88H776Z"/><path class="azul" d="M840 72H856V88Z"/><path class="slab" d="M840 72L856 88H840Z"/><path class="azul" d="M904 72H920V88Z"/><path class="slab" d="M904 72L920 88H904Z"/><path class="azul" d="M808 104H824V120Z"/><path class="slab" d="M808 104L824 120H808Z"/><path class="azul" d="M872 104H888V120Z"/><path class="slab" d="M872 104L888 120H872Z"/><path class="azul" d="M936 104H952V120Z"/><path class="slab" d="M936 104L952 120H936Z"/><path class="azul" d="M776 136H792V152Z"/><path class="slab" d="M776 136L792 152H776Z"/><path class="azul" d="M840 136H856V152Z"/><path class="slab" d="M840 136L856 152H840Z"/><path class="azul" d="M904 136H920V152Z"/><path class="slab" d="M904 136L920 152H904Z"/>
+</svg>
+</div>
+<div class="words">
+<h1 class="name">SPL<br>Vendas</h1>
+<p class="tag">A máquina de vendas, peça por peça.</p>
+</div>
+</div>
+</body>
+</html>
